@@ -322,13 +322,20 @@ h3{font:400 clamp(20px,2.1vw,26px)/1.12 Anton,Impact,sans-serif;letter-spacing:.
 @media (max-width:480px){.road{grid-template-columns:1fr}.road:before{display:none}}
 
 /* track record */
-.track-stack{display:flex;flex-direction:column;gap:24px}
-.track{display:grid;grid-template-columns:130px 1fr;gap:28px;padding:32px;border-radius:20px;background:linear-gradient(150deg,rgba(46,124,246,.22),rgba(255,204,0,.1));border:1px solid rgba(255,255,255,.18)}
+.track-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;align-items:stretch}
+.track{display:flex;flex-direction:column;gap:18px;padding:26px 22px;border-radius:20px;background:linear-gradient(150deg,rgba(46,124,246,.22),rgba(255,255,255,.08));border:1px solid rgba(255,255,255,.18)}
+.track.ceo{background:linear-gradient(150deg,rgba(255,204,0,.18),rgba(46,124,246,.16));border-color:rgba(255,204,0,.35)}
+.track.coo{background:linear-gradient(150deg,rgba(46,124,246,.22),rgba(24,209,106,.12))}
 .track.cco{background:linear-gradient(150deg,rgba(212,60,232,.18),rgba(46,124,246,.16))}
-.badge.cco{background:linear-gradient(145deg,#D43CE8,#9B2CF2);color:#fff;box-shadow:0 8px 0 #6215a8}
-.badge{width:120px;height:120px;border-radius:50%;display:grid;place-items:center;text-align:center;background:var(--y);color:#1d1300;font:400 18px/1.05 LG,sans-serif;transform:rotate(-8deg);box-shadow:0 8px 0 var(--y2)}
+.track-head{display:flex;align-items:center;gap:14px}
+.track-head .badge{width:58px;height:58px;flex-shrink:0;border-radius:14px;display:flex;align-items:center;justify-content:center;font:800 18px Barlow,sans-serif;letter-spacing:.06em}
+.badge.ceo{background:linear-gradient(145deg,#FFE055,#E0A800);color:#091224;box-shadow:0 6px 0 #946800}
+.badge.coo{background:linear-gradient(145deg,#3A8DFF,#1A5CD4);color:#fff;box-shadow:0 6px 0 #0D3585}
+.badge.cco{background:linear-gradient(145deg,#D43CE8,#9B2CF2);color:#fff;box-shadow:0 6px 0 #6215a8}
+.track-head h3{margin:0;font-size:21px;line-height:1.15}
+.role-sub{font-size:13px;font-weight:700;color:var(--y);margin-top:3px;line-height:1.25}
+@media (max-width:980px){.track-grid{grid-template-columns:1fr}}
 .tr-list{margin:16px 0 0;padding-left:20px}.tr-list li{margin:0 0 12px}.tr-list b{color:var(--y)}
-@media (max-width:700px){.track{grid-template-columns:1fr;padding:22px}.badge{width:92px;height:92px;font-size:14px}}
 
 /* contact & footer */
 .contact{position:relative;padding:110px 0 90px;text-align:center;background-color:#07132B;background-image:url(assets/img/clash-pattern.svg),radial-gradient(90% 80% at 50% 0%,#163E8F,#07132B 75%);background-size:220px 220px,100% 100%}

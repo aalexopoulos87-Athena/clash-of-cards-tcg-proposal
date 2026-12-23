@@ -144,7 +144,7 @@ var PHASES=[
     "turn":"TURN 1 · 1X ELIXIR",
     "isDouble":false,
     "pips":1,
-    "elxLabel":"1 / 6 Elixir (Auto-Ramp)",
+    "elxLabel":"1 Elixir (Auto-Ramp)",
     "heroLabel":"Barbarian King · Ready · Crown Leader: You",
     "crowns":0,
     "lanes":{
@@ -152,13 +152,13 @@ var PHASES=[
       "center":{"cls":"","status":"Opens when a Princess falls"},
       "right":{"cls":"","status":"Flips on Turn 3"}
     },
-    "cap":"Step 01 (Elixir Bar & Draw): Advance your physical purple Elixir Bar automatically (1 to 6 ramp, Double Elixir on Turns 5 and 6) and draw up to hand limit."
+    "cap":"Step 01 (Elixir Bar & Draw): Advance your physical purple Elixir Bar automatically each turn (ramping into late-game Double Elixir) and draw up to hand limit."
   },
   {
     "turn":"TURN 3 · SECRET FACE-DOWN DEPLOY",
     "isDouble":false,
     "pips":3,
-    "elxLabel":"3 / 6 Elixir (Auto-Ramp)",
+    "elxLabel":"3 Elixir (Auto-Ramp)",
     "heroLabel":"Barbarian King · Committed Face-Down",
     "crowns":0,
     "lanes":{
@@ -172,7 +172,7 @@ var PHASES=[
     "turn":"TURN 4 · SIMULTANEOUS REVEAL",
     "isDouble":false,
     "pips":4,
-    "elxLabel":"4 / 6 Elixir · Prediction Spells Flip",
+    "elxLabel":"4 Elixir · Prediction Spells Flip",
     "heroLabel":"Priority Token Resolves On Reveal!",
     "crowns":1,
     "lanes":{
@@ -183,7 +183,7 @@ var PHASES=[
     "cap":"Step 03 (Simultaneous Reveal & Spells): Flip all lanes together using the Priority / Crown Leader token. Face-down Zap, Fireball, Freeze, Rage, and The Log reward pure prediction and bluffing."
   },
   {
-    "turn":"TURN 6 · TOWER DAMAGE & CROWNS",
+    "turn":"CLASH PHASE · TOWER DAMAGE & CROWNS",
     "isDouble":true,
     "pips":6,
     "elxLabel":"6 / 6 · 2X DOUBLE ELIXIR",
@@ -194,10 +194,10 @@ var PHASES=[
       "center":{"cls":"claimed","status":"King Tower Down (Instant 3-Crown!)"},
       "right":{"cls":"active","status":"Contested Bridge"}
     },
-    "cap":"Step 04 (Tower Damage & Crowns): Winning a lane damages its Tower. Knock down a Princess Tower for 1 Crown and open the King Tower; destroy the King Tower for an instant 3-Crown win, or hold most Crowns after Turn 6 (Turn 7 Sudden Death on a tie)."
+    "cap":"Step 04 (Tower Damage & Crowns): Winning a lane damages its Tower. Knock down a Princess Tower for 1 Crown and open the King Tower; destroy the King Tower for an instant 3-Crown win, or hold the Crown lead (Sudden Death on a tie)."
   },
   {
-    "turn":"TURNS 5-6 · 2X DOUBLE ELIXIR",
+    "turn":"LATE GAME · 2X DOUBLE ELIXIR",
     "isDouble":true,
     "pips":6,
     "elxLabel":"2X Double Elixir + Royal Wager",
@@ -208,7 +208,7 @@ var PHASES=[
       "center":{"cls":"contested","status":"King Tower Open! P.E.K.K.A. Push"},
       "right":{"cls":"contested","status":"Royal Wager: 2x Stakes!"}
     },
-    "cap":"Turns 5 & 6 (Double Elixir & Royal Wager): Elixir doubles on Turns 5 and 6 for massive Champion Ability and heavy troop swings. Trigger a Royal Wager to double League Crowns on the line (Accept or Retreat)."
+    "cap":"Late Game (Double Elixir & Royal Wager): Elixir doubles in the late-game phase for massive Champion Ability and heavy troop swings. Trigger a Royal Wager to double League Crowns on the line (Accept or Retreat)."
   }
 ];
 
