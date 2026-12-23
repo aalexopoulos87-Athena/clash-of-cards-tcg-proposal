@@ -322,7 +322,10 @@ h3{font:400 clamp(20px,2.1vw,26px)/1.12 Anton,Impact,sans-serif;letter-spacing:.
 @media (max-width:480px){.road{grid-template-columns:1fr}.road:before{display:none}}
 
 /* track record */
+.track-stack{display:flex;flex-direction:column;gap:24px}
 .track{display:grid;grid-template-columns:130px 1fr;gap:28px;padding:32px;border-radius:20px;background:linear-gradient(150deg,rgba(46,124,246,.22),rgba(255,204,0,.1));border:1px solid rgba(255,255,255,.18)}
+.track.cco{background:linear-gradient(150deg,rgba(212,60,232,.18),rgba(46,124,246,.16))}
+.badge.cco{background:linear-gradient(145deg,#D43CE8,#9B2CF2);color:#fff;box-shadow:0 8px 0 #6215a8}
 .badge{width:120px;height:120px;border-radius:50%;display:grid;place-items:center;text-align:center;background:var(--y);color:#1d1300;font:400 18px/1.05 LG,sans-serif;transform:rotate(-8deg);box-shadow:0 8px 0 var(--y2)}
 .tr-list{margin:16px 0 0;padding-left:20px}.tr-list li{margin:0 0 12px}.tr-list b{color:var(--y)}
 @media (max-width:700px){.track{grid-template-columns:1fr;padding:22px}.badge{width:92px;height:92px;font-size:14px}}

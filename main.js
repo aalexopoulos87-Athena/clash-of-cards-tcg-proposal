@@ -34,7 +34,69 @@ if(sky){
   }
 }
 
-var CARDS={"king":{"name":"Barbarian King","role":"Champion Hero · Hero Legend Zone","rarity":"Legendary · COC 001","cost":"4 Elixir","hp":"10 HP","dmg":"4 DMG","trigTitle":"Triggered: Royal Rally","trigText":"When Barbarian King enters a Bridge Showdown, your other melee troops in that lane gain +1 DMG this turn.","ultTitle":"Ultimate (Once Per Game): Iron Fist","ultText":"Summon 2 Barbarians into this lane, heal 3 HP, and gain +2 DMG during the Showdown."},"queen":{"name":"Archer Queen","role":"Champion Hero · Hero Legend Zone","rarity":"Legendary · COC 002","cost":"4 Elixir","hp":"7 HP","dmg":"4 DMG","trigTitle":"Triggered: X-Bow Volley","trigText":"May target enemy troops or Towers in an adjacent Arena lane without leaving her bridge.","ultTitle":"Ultimate (Once Per Game): Royal Cloak","ultText":"Untargetable by Reaction Spells and Towers this Showdown; deal 4 damage to any Princess or King Tower."},"hog":{"name":"Hog Rider","role":"Bridge Runner · Fast Striker","rarity":"Epic · COC 003","cost":"3 Elixir","hp":"6 HP","dmg":"3 DMG","trigTitle":"Triggered: Bridge Leap","trigText":"Bypasses defending ground troops on reveal to strike the lane's Princess or King Tower directly.","ultTitle":"Ultimate (Once Per Game): Hog Stampede","ultText":"Move Hog Rider to another Arena lane before Showdown and deal 3 bonus Tower damage."},"pekka":{"name":"P.E.K.K.A.","role":"Heavy Tank · Showdown Anchor","rarity":"Epic · COC 004","cost":"6 Elixir","hp":"11 HP","dmg":"5 DMG","trigTitle":"Triggered: Heavy Plate","trigText":"Reduces all incoming Showdown and Reaction Spell damage by 1 (minimum 1).","ultTitle":"Ultimate (Once Per Game): Unstoppable Cleave","ultText":"Deal 6 damage to an opposing unit or Tower in this lane; excess damage carries straight to the Tower."},"inferno":{"name":"Inferno Tower","role":"Arena Building · Lane Defender","rarity":"Legendary · COC 005","cost":"5 Elixir","hp":"9 HP","dmg":"3 DMG","trigTitle":"Defense: Ramp Beam","trigText":"Each Showdown in this lane, choose: deal 4 DMG to 1 heavy attacker, or 1 DMG to up to 3 attackers.","ultTitle":"Ultimate (Once Per Game): Overcharge","ultText":"Double this building's beam damage for the Showdown; opposing units in this lane cannot heal."}};
+var CARDS={
+  "king":{
+    "name":"Barbarian King",
+    "role":"Clash Legend · Champion Zone",
+    "rarity":"Champion · CLH 001",
+    "cost":"4 Elixir",
+    "hp":"10 HP",
+    "dmg":"4 DMG",
+    "trigTitle":"On Reveal: Royal Rally",
+    "trigText":"When Barbarian King flips face-up into a lane, your other melee troops in that lane gain +1 DMG this turn.",
+    "ultTitle":"Champion Ability (Once Per Match · 2 Elixir): Iron Fist",
+    "ultText":"Summon 2 Barbarians into this lane, heal 3 HP, and gain +2 DMG for this turn's lane clash."
+  },
+  "queen":{
+    "name":"Archer Queen",
+    "role":"Clash Legend · Champion Zone",
+    "rarity":"Champion · CLH 002",
+    "cost":"4 Elixir",
+    "hp":"7 HP",
+    "dmg":"4 DMG",
+    "trigTitle":"Ongoing: X-Bow Volley",
+    "trigText":"May target opposing troops or Towers in an adjacent Arena lane without leaving her bridge.",
+    "ultTitle":"Champion Ability (Once Per Match · 2 Elixir): Royal Cloak",
+    "ultText":"Cannot be targeted by opposing Spells or Towers this turn; deal 4 damage to any Princess or King Tower."
+  },
+  "hog":{
+    "name":"Hog Rider",
+    "role":"Troop · Bridge Runner",
+    "rarity":"Epic · CLH 003",
+    "cost":"3 Elixir",
+    "hp":"6 HP",
+    "dmg":"3 DMG",
+    "trigTitle":"On Reveal: Bridge Leap",
+    "trigText":"Bypasses defending ground troops when revealed face-up to strike the lane's Princess or King Tower directly.",
+    "ultTitle":"Deck Velocity: Fast Cycle (4x Playset)",
+    "ultText":"Low-cost pressure unit that punishes unguarded bridges and fuels fast draw-to-hand-limit tempo decks."
+  },
+  "pekka":{
+    "name":"P.E.K.K.A.",
+    "role":"Troop · Heavy Anchor",
+    "rarity":"Epic · CLH 004",
+    "cost":"6 Elixir",
+    "hp":"11 HP",
+    "dmg":"5 DMG",
+    "trigTitle":"Ongoing: Heavy Plate",
+    "trigText":"Reduces all incoming combat and Spell damage by 1 (minimum 1) while holding the lane.",
+    "ultTitle":"On Reveal: Unstoppable Cleave",
+    "ultText":"Deal 4 damage to an opposing unit in this lane; any excess damage carries straight to the lane's Tower."
+  },
+  "inferno":{
+    "name":"Inferno Tower",
+    "role":"Arena Building · Lane Defender",
+    "rarity":"Legendary · CLH 005",
+    "cost":"5 Elixir",
+    "hp":"9 HP",
+    "dmg":"3 DMG",
+    "trigTitle":"Ongoing: Ramp Beam",
+    "trigText":"At the start of each turn's clash, Inferno Tower's beam ramps +2 DMG against the highest-HP attacker in its lane.",
+    "ultTitle":"On Reveal: Lock-On",
+    "ultText":"Immediately deal 2 DMG to the highest-cost opposing unit revealed in this lane; opposing units here cannot heal this turn."
+  }
+};
+
 var ciName=document.getElementById('ci-name');
 var ciRole=document.getElementById('ci-role');
 var ciRarity=document.getElementById('ci-rarity');
@@ -71,7 +133,79 @@ rarFigs.forEach(function(fig){
   fig.addEventListener('click',function(){selectCard(fig.getAttribute('data-card'));});
 });
 
-var PHASES=[{"turn":"TURN 1 · 1X ELIXIR","isDouble":false,"pips":2,"elxLabel":"2 / 6 Elixir Channeled","heroLabel":"Barbarian King · Ready in Zone","crowns":0,"lanes":{"left":{"cls":"active","status":"Revealed: Spell Valley"},"center":{"cls":"","status":"Flips on Turn 2"},"right":{"cls":"","status":"Flips on Turn 3"}},"cap":"Step 01 (Elixir Up): Automatically channel Elixir from your separate 10-card Elixir Deck (zero mana screw) and reveal Turn 1's Arena Modifier."},{"turn":"TURN 3 · ALL 3 LANES LIVE","isDouble":false,"pips":3,"elxLabel":"3 / 6 Elixir Channeled","heroLabel":"Barbarian King · Deployed Center","crowns":0,"lanes":{"left":{"cls":"active","status":"Hog Rider (Face-Down)"},"center":{"cls":"active","status":"Barbarian King Deployed"},"right":{"cls":"active","status":"Inferno Tower Set"}},"cap":"Step 02 (Deploy & Reveal): Commit Troops, Buildings, or your Champion Hero across the 3 bridges simultaneously, then flip face-up for high-tension mind games."},{"turn":"TURN 4 · BRIDGE SHOWDOWN","isDouble":false,"pips":4,"elxLabel":"4 / 6 Elixir · 2 Open for Spells","heroLabel":"Iron Fist Ultimate Triggered!","crowns":1,"lanes":{"left":{"cls":"claimed","status":"Princess Down (+1 Crown)"},"center":{"cls":"contested","status":"Showdown: Zap + Fireball!"},"right":{"cls":"","status":"Held by Inferno Tower"}},"cap":"Step 03 (Bridge Showdown): Contested bridges trigger fast Showdowns where Chiefs fire instant Reaction Spells (Zap, Fireball, Freeze, Rage, The Log) to swing combat."},{"turn":"TURN 6 · FINAL CROWN CHECK","isDouble":true,"pips":6,"elxLabel":"6 / 6 · 2X DOUBLE ELIXIR","heroLabel":"King's Keep Breached!","crowns":3,"lanes":{"left":{"cls":"claimed","status":"Claimed (+1 Crown)"},"center":{"cls":"claimed","status":"King Tower Down (3-Crown!)"},"right":{"cls":"active","status":"Contested Bridge"}},"cap":"Step 04 (Score Crowns): Win 2 of 3 Arena lanes or lead in Crowns after Turn 6, or smash the awakened King Tower for an instant 3-Crown Victory (Sudden Death Overtime on a tie)."},{"turn":"TURNS 5-6 · 2X DOUBLE ELIXIR","isDouble":true,"pips":6,"elxLabel":"2X Elixir Surge + Royal Wager","heroLabel":"Ultimates & High-Cost Push!","crowns":2,"lanes":{"left":{"cls":"claimed","status":"Claimed (+1 Crown)"},"center":{"cls":"contested","status":"King Awakened! P.E.K.K.A. Push"},"right":{"cls":"contested","status":"Royal Wager: 2x Stakes!"}},"cap":"Turns 5 & 6 (Double Elixir & Royal Wager): Elixir generation doubles for huge P.E.K.K.A. and Hero pushes. Trigger a Royal Wager to double the War Crowns on the line (Accept or Retreat)."}];
+var PHASES=[
+  {
+    "turn":"TURN 1 · 1X ELIXIR",
+    "isDouble":false,
+    "pips":1,
+    "elxLabel":"1 / 6 Elixir (Auto-Ramp)",
+    "heroLabel":"Barbarian King · Ready · Crown Leader: You",
+    "crowns":0,
+    "lanes":{
+      "left":{"cls":"active","status":"Revealed: Spell Valley"},
+      "center":{"cls":"","status":"Opens when a Princess falls"},
+      "right":{"cls":"","status":"Flips on Turn 3"}
+    },
+    "cap":"Step 01 (Elixir Bar & Draw): Advance your physical purple Elixir Bar automatically (1 to 6 ramp, Double Elixir on Turns 5 and 6) and draw up to hand limit."
+  },
+  {
+    "turn":"TURN 3 · SECRET FACE-DOWN DEPLOY",
+    "isDouble":false,
+    "pips":3,
+    "elxLabel":"3 / 6 Elixir (Auto-Ramp)",
+    "heroLabel":"Barbarian King · Committed Face-Down",
+    "crowns":0,
+    "lanes":{
+      "left":{"cls":"active","status":"Hog Rider + Zap (Face-Down)"},
+      "center":{"cls":"active","status":"Barbarian King (Face-Down)"},
+      "right":{"cls":"active","status":"Inferno Tower (Face-Down)"}
+    },
+    "cap":"Step 02 (Secret Face-Down Deploy): Both players secretly place Troops, Buildings, Champions, and prediction Spells face-down across the 3 lanes at the same time."
+  },
+  {
+    "turn":"TURN 4 · SIMULTANEOUS REVEAL",
+    "isDouble":false,
+    "pips":4,
+    "elxLabel":"4 / 6 Elixir · Prediction Spells Flip",
+    "heroLabel":"Priority Token Resolves On Reveal!",
+    "crowns":1,
+    "lanes":{
+      "left":{"cls":"claimed","status":"Princess Down (+1 Crown, King Open!)"},
+      "center":{"cls":"contested","status":"Face-Down Fireball + The Log Flip!"},
+      "right":{"cls":"","status":"Ongoing: Inferno Tower Ramping"}
+    },
+    "cap":"Step 03 (Simultaneous Reveal & Spells): Flip all lanes together using the Priority / Crown Leader token. Face-down Zap, Fireball, Freeze, Rage, and The Log reward pure prediction and bluffing."
+  },
+  {
+    "turn":"TURN 6 · TOWER DAMAGE & CROWNS",
+    "isDouble":true,
+    "pips":6,
+    "elxLabel":"6 / 6 · 2X DOUBLE ELIXIR",
+    "heroLabel":"King Tower Destroyed: 3-Crown Win!",
+    "crowns":3,
+    "lanes":{
+      "left":{"cls":"claimed","status":"Princess Down (+1 Crown)"},
+      "center":{"cls":"claimed","status":"King Tower Down (Instant 3-Crown!)"},
+      "right":{"cls":"active","status":"Contested Bridge"}
+    },
+    "cap":"Step 04 (Tower Damage & Crowns): Winning a lane damages its Tower. Knock down a Princess Tower for 1 Crown and open the King Tower; destroy the King Tower for an instant 3-Crown win, or hold most Crowns after Turn 6 (Turn 7 Sudden Death on a tie)."
+  },
+  {
+    "turn":"TURNS 5-6 · 2X DOUBLE ELIXIR",
+    "isDouble":true,
+    "pips":6,
+    "elxLabel":"2X Double Elixir + Royal Wager",
+    "heroLabel":"Champion Ability (2 Elixir): Iron Fist!",
+    "crowns":2,
+    "lanes":{
+      "left":{"cls":"claimed","status":"Princess Down (+1 Crown)"},
+      "center":{"cls":"contested","status":"King Tower Open! P.E.K.K.A. Push"},
+      "right":{"cls":"contested","status":"Royal Wager: 2x Stakes!"}
+    },
+    "cap":"Turns 5 & 6 (Double Elixir & Royal Wager): Elixir doubles on Turns 5 and 6 for massive Champion Ability and heavy troop swings. Trigger a Royal Wager to double League Crowns on the line (Accept or Retreat)."
+  }
+];
+
 var steps=[].slice.call(document.querySelectorAll('.step'));
 var abTurn=document.getElementById('ab-turn');
 var abCrowns=[].slice.call(document.querySelectorAll('.ab-crown'));
@@ -118,7 +252,7 @@ if(wagerBtn){
     wagerBtn.textContent=wagerOn?'Royal Wager Active (2x Crowns)':'Trigger Royal Wager (2x)';
     if(wagerStakes){
       wagerStakes.innerHTML=wagerOn
-        ?'Match Stakes: <b>2x War Crowns</b> (Opponent must Accept or Retreat)'
+        ?'Match Stakes: <b>2x League Crowns</b> (Opponent must Accept or Retreat)'
         :'Match Stakes: <b>Standard 1x Crowns</b> (Raise stakes once per match)';
     }
   });
