@@ -34,7 +34,7 @@ if(sky){
   }
 }
 
-var CARDS={"king":{"name":"Barbarian King","role":"Hero · Village War Leader","rarity":"Legendary · COC 001","cost":"2 Dark Elixir","hp":"10 HP","dmg":"4 DMG","trigTitle":"Triggered: Royal Rally","trigText":"When Barbarian King joins a raid, your other melee troops gain +1 DMG this turn.","ultTitle":"Ultimate (Once Per Game): Iron Fist","ultText":"Summon 2 Barbarians, heal 3 HP, and gain +2 DMG for this raid."},"queen":{"name":"Archer Queen","role":"Hero · Ranged Tactician","rarity":"Legendary · COC 002","cost":"2 Dark Elixir","hp":"7 HP","dmg":"4 DMG","trigTitle":"Triggered: X-Bow Volley","trigText":"Ignores Walls when targeting buildings within 2 plots.","ultTitle":"Ultimate (Once Per Game): Royal Cloak","ultText":"Untargetable by Defenses this turn; deal 4 Elixir damage to any building."},"hog":{"name":"Hog Rider","role":"Dark Troop · Wall Leaper","rarity":"Epic · COC 003","cost":"3 Dark Elixir","hp":"6 HP","dmg":"3 DMG","trigTitle":"Triggered: Wall Leap","trigText":"Vaults over Walls and attacks Defense buildings directly.","ultTitle":"Ultimate (Once Per Game): Hog Stampede","ultText":"Ready this unit and deal 3 bonus damage to target Defense."},"pekka":{"name":"P.E.K.K.A.","role":"Elixir Troop · Heavy Armor","rarity":"Epic · COC 004","cost":"6 Elixir","hp":"11 HP","dmg":"5 DMG","trigTitle":"Triggered: Heavy Plate","trigText":"Reduces all incoming Defense damage by 1 (minimum 1).","ultTitle":"Ultimate (Once Per Game): Unstoppable Cleave","ultText":"Deal 6 damage to a building and destroy 1 adjacent Wall."},"inferno":{"name":"Inferno Tower","role":"Defense · Magma Fortress","rarity":"Legendary · COC 005","cost":"5 Elixir + 1 Dark Elixir","hp":"9 HP","dmg":"3 DMG","trigTitle":"Defense: Single / Multi Lock","trigText":"Each raid, choose: deal 4 DMG to 1 attacker, or 1 DMG to up to 3 attackers.","ultTitle":"Ultimate (Once Per Game): Overcharge","ultText":"Double this tower's beam damage this raid; targets cannot heal."}};
+var CARDS={"king":{"name":"Barbarian King","role":"Champion Hero · Hero Legend Zone","rarity":"Legendary · COC 001","cost":"4 Elixir","hp":"10 HP","dmg":"4 DMG","trigTitle":"Triggered: Royal Rally","trigText":"When Barbarian King enters a Bridge Showdown, your other melee troops in that lane gain +1 DMG this turn.","ultTitle":"Ultimate (Once Per Game): Iron Fist","ultText":"Summon 2 Barbarians into this lane, heal 3 HP, and gain +2 DMG during the Showdown."},"queen":{"name":"Archer Queen","role":"Champion Hero · Hero Legend Zone","rarity":"Legendary · COC 002","cost":"4 Elixir","hp":"7 HP","dmg":"4 DMG","trigTitle":"Triggered: X-Bow Volley","trigText":"May target enemy troops or Towers in an adjacent Arena lane without leaving her bridge.","ultTitle":"Ultimate (Once Per Game): Royal Cloak","ultText":"Untargetable by Reaction Spells and Towers this Showdown; deal 4 damage to any Princess or King Tower."},"hog":{"name":"Hog Rider","role":"Bridge Runner · Fast Striker","rarity":"Epic · COC 003","cost":"3 Elixir","hp":"6 HP","dmg":"3 DMG","trigTitle":"Triggered: Bridge Leap","trigText":"Bypasses defending ground troops on reveal to strike the lane's Princess or King Tower directly.","ultTitle":"Ultimate (Once Per Game): Hog Stampede","ultText":"Move Hog Rider to another Arena lane before Showdown and deal 3 bonus Tower damage."},"pekka":{"name":"P.E.K.K.A.","role":"Heavy Tank · Showdown Anchor","rarity":"Epic · COC 004","cost":"6 Elixir","hp":"11 HP","dmg":"5 DMG","trigTitle":"Triggered: Heavy Plate","trigText":"Reduces all incoming Showdown and Reaction Spell damage by 1 (minimum 1).","ultTitle":"Ultimate (Once Per Game): Unstoppable Cleave","ultText":"Deal 6 damage to an opposing unit or Tower in this lane; excess damage carries straight to the Tower."},"inferno":{"name":"Inferno Tower","role":"Arena Building · Lane Defender","rarity":"Legendary · COC 005","cost":"5 Elixir","hp":"9 HP","dmg":"3 DMG","trigTitle":"Defense: Ramp Beam","trigText":"Each Showdown in this lane, choose: deal 4 DMG to 1 heavy attacker, or 1 DMG to up to 3 attackers.","ultTitle":"Ultimate (Once Per Game): Overcharge","ultText":"Double this building's beam damage for the Showdown; opposing units in this lane cannot heal."}};
 var ciName=document.getElementById('ci-name');
 var ciRole=document.getElementById('ci-role');
 var ciRarity=document.getElementById('ci-rarity');
@@ -71,27 +71,57 @@ rarFigs.forEach(function(fig){
   fig.addEventListener('click',function(){selectCard(fig.getAttribute('data-card'));});
 });
 
-var PHASES=[{"elixir":"4","dark":"2","stars":0,"active":["p-elx","p-de"],"raided":[],"cap":"Phase 01 (Collect): Harvest Elixir from your Collector and Dark Elixir from your Drill, then draw 2 cards."},{"elixir":"2","dark":"2","stars":0,"active":["p-wall","p-inf","p-th"],"raided":[],"cap":"Phase 02 (Build): Fortify your 8-Plot Village with Walls, Inferno Towers, or upgrade your Town Hall."},{"elixir":"1","dark":"0","stars":1,"active":["p-can","p-at"],"raided":["p-can"],"cap":"Phase 03 (Deploy): Drop Barbarian King, Archer Queen, Hog Rider, and P.E.K.K.A. into raid lanes (50% damage = Star 1)."},{"elixir":"1","dark":"0","stars":2,"active":["p-th","p-inf"],"raided":["p-can","p-wall","p-th"],"cap":"Phase 04 (Raid): Trigger Iron Fist or Royal Cloak to breach Walls and drop the opponent's Town Hall for Star 2."},{"elixir":"5","dark":"3","stars":3,"active":["p-cc","p-th"],"raided":["p-can","p-wall","p-at","p-th","p-inf"],"cap":"Phase 05 (Regroup): Clear all 8 plots for a 3-Star Total Wipeout, or untap defenses and pass Clan Castle reinforcements."}];
+var PHASES=[{"turn":"TURN 1 · 1X ELIXIR","isDouble":false,"pips":2,"elxLabel":"2 / 6 Elixir Channeled","heroLabel":"Barbarian King · Ready in Zone","crowns":0,"lanes":{"left":{"cls":"active","status":"Revealed: Spell Valley"},"center":{"cls":"","status":"Flips on Turn 2"},"right":{"cls":"","status":"Flips on Turn 3"}},"cap":"Step 01 (Elixir Up): Automatically channel Elixir from your separate 10-card Elixir Deck (zero mana screw) and reveal Turn 1's Arena Modifier."},{"turn":"TURN 3 · ALL 3 LANES LIVE","isDouble":false,"pips":3,"elxLabel":"3 / 6 Elixir Channeled","heroLabel":"Barbarian King · Deployed Center","crowns":0,"lanes":{"left":{"cls":"active","status":"Hog Rider (Face-Down)"},"center":{"cls":"active","status":"Barbarian King Deployed"},"right":{"cls":"active","status":"Inferno Tower Set"}},"cap":"Step 02 (Deploy & Reveal): Commit Troops, Buildings, or your Champion Hero across the 3 bridges simultaneously, then flip face-up for high-tension mind games."},{"turn":"TURN 4 · BRIDGE SHOWDOWN","isDouble":false,"pips":4,"elxLabel":"4 / 6 Elixir · 2 Open for Spells","heroLabel":"Iron Fist Ultimate Triggered!","crowns":1,"lanes":{"left":{"cls":"claimed","status":"Princess Down (+1 Crown)"},"center":{"cls":"contested","status":"Showdown: Zap + Fireball!"},"right":{"cls":"","status":"Held by Inferno Tower"}},"cap":"Step 03 (Bridge Showdown): Contested bridges trigger fast Showdowns where Chiefs fire instant Reaction Spells (Zap, Fireball, Freeze, Rage, The Log) to swing combat."},{"turn":"TURN 6 · FINAL CROWN CHECK","isDouble":true,"pips":6,"elxLabel":"6 / 6 · 2X DOUBLE ELIXIR","heroLabel":"King's Keep Breached!","crowns":3,"lanes":{"left":{"cls":"claimed","status":"Claimed (+1 Crown)"},"center":{"cls":"claimed","status":"King Tower Down (3-Crown!)"},"right":{"cls":"active","status":"Contested Bridge"}},"cap":"Step 04 (Score Crowns): Win 2 of 3 Arena lanes or lead in Crowns after Turn 6, or smash the awakened King Tower for an instant 3-Crown Victory (Sudden Death Overtime on a tie)."},{"turn":"TURNS 5-6 · 2X DOUBLE ELIXIR","isDouble":true,"pips":6,"elxLabel":"2X Elixir Surge + Royal Wager","heroLabel":"Ultimates & High-Cost Push!","crowns":2,"lanes":{"left":{"cls":"claimed","status":"Claimed (+1 Crown)"},"center":{"cls":"contested","status":"King Awakened! P.E.K.K.A. Push"},"right":{"cls":"contested","status":"Royal Wager: 2x Stakes!"}},"cap":"Turns 5 & 6 (Double Elixir & Royal Wager): Elixir generation doubles for huge P.E.K.K.A. and Hero pushes. Trigger a Royal Wager to double the War Crowns on the line (Accept or Retreat)."}];
 var steps=[].slice.call(document.querySelectorAll('.step'));
-var plots=[].slice.call(document.querySelectorAll('.plot'));
-var vbStars=[].slice.call(document.querySelectorAll('.vb-star'));
-var vbElx=document.getElementById('vb-elx');
-var vbDe=document.getElementById('vb-de');
-var vbCap=document.getElementById('vb-cap');
+var abTurn=document.getElementById('ab-turn');
+var abCrowns=[].slice.call(document.querySelectorAll('.ab-crown'));
+var abPips=[].slice.call(document.querySelectorAll('.elx-pip'));
+var abElxTxt=document.getElementById('ab-elx-txt');
+var abHeroTxt=document.getElementById('ab-hero-txt');
+var abCap=document.getElementById('ab-cap');
+var laneEls={
+  left:document.getElementById('lane-left'),
+  center:document.getElementById('lane-center'),
+  right:document.getElementById('lane-right')
+};
+var wagerBtn=document.getElementById('wager-btn');
+var wagerStakes=document.getElementById('wager-stakes');
+var wagerOn=false;
 var manualPhase=false;
 
 function setPhase(idx){
   var ph=PHASES[idx]; if(!ph)return;
   steps.forEach(function(s,i){s.classList.toggle('on',i===idx);});
-  plots.forEach(function(p){
-    var id=p.id;
-    p.classList.toggle('active',ph.active.indexOf(id)!==-1);
-    p.classList.toggle('raided',ph.raided.indexOf(id)!==-1);
+  if(abTurn){
+    abTurn.textContent=ph.turn;
+    abTurn.classList.toggle('double',!!ph.isDouble);
+  }
+  abCrowns.forEach(function(c,i){c.classList.toggle('lit',i<ph.crowns);});
+  abPips.forEach(function(p,i){p.classList.toggle('on',i<ph.pips);});
+  if(abElxTxt)abElxTxt.textContent=ph.elxLabel;
+  if(abHeroTxt)abHeroTxt.textContent=ph.heroLabel;
+  if(abCap)abCap.textContent=ph.cap;
+  ['left','center','right'].forEach(function(k){
+    var el=laneEls[k], cfg=ph.lanes[k];
+    if(!el||!cfg)return;
+    el.classList.remove('active','contested','claimed');
+    if(cfg.cls)el.classList.add(cfg.cls);
+    var st=el.querySelector('.lane-status');
+    if(st)st.textContent=cfg.status;
   });
-  vbStars.forEach(function(st,i){st.classList.toggle('lit',i<ph.stars);});
-  if(vbElx)vbElx.textContent=ph.elixir;
-  if(vbDe)vbDe.textContent=ph.dark;
-  if(vbCap)vbCap.textContent=ph.cap;
+}
+
+if(wagerBtn){
+  wagerBtn.addEventListener('click',function(){
+    wagerOn=!wagerOn;
+    wagerBtn.classList.toggle('on',wagerOn);
+    wagerBtn.textContent=wagerOn?'Royal Wager Active (2x Crowns)':'Trigger Royal Wager (2x)';
+    if(wagerStakes){
+      wagerStakes.innerHTML=wagerOn
+        ?'Match Stakes: <b>2x War Crowns</b> (Opponent must Accept or Retreat)'
+        :'Match Stakes: <b>Standard 1x Crowns</b> (Raise stakes once per match)';
+    }
+  });
 }
 
 steps.forEach(function(s,i){
