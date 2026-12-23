@@ -186,7 +186,7 @@ var PHASES=[
     "turn":"CLASH PHASE · TOWER DAMAGE & CROWNS",
     "isDouble":true,
     "pips":6,
-    "elxLabel":"6 / 6 · 2X DOUBLE ELIXIR",
+    "elxLabel":"MAX · 2X DOUBLE ELIXIR",
     "heroLabel":"King Tower Destroyed: 3-Crown Win!",
     "crowns":3,
     "lanes":{
