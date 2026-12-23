@@ -90,13 +90,13 @@ var CARDS={
   "inferno":{
     "name":"Inferno Tower",
     "role":"Arena Building · Lane Defender",
-    "rarity":"Legendary · CLH 005",
+    "rarity":"Rare · CLH 005",
     "cost":"5 Elixir",
     "hp":"9 HP",
     "dmg":"2+ DMG",
     "isChampion":false,
     "trigTitle":"Ongoing: Escalating Beam",
-    "trigText":"Deals 2 DMG on Turn 1 in play, +2 DMG each turn it stays active (up to 6 DMG) to melt heavy tanks.",
+    "trigText":"Deals 2 DMG on its first turn in play, +2 DMG each turn it stays locked on (up to 6 DMG) to melt heavy tanks.",
     "ultTitle":"Ongoing: Tower Guard",
     "ultText":"Enemy troops in this lane must target Inferno Tower before damaging your Princess or King Tower."
   }

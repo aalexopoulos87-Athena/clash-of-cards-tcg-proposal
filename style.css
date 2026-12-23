@@ -390,3 +390,10 @@ section[id]{scroll-margin-top:60px}
   .qrbox{width:80px;height:80px;padding:6px}
   .contact{padding:76px 0 64px}
 }
+
+.copub-banner{margin-top:24px;padding:24px 28px;border-radius:18px;background:linear-gradient(135deg,rgba(255,204,0,.14),rgba(46,124,246,.2));border:1px solid rgba(255,204,0,.38);display:flex;align-items:center;gap:22px}
+.copub-tag{flex-shrink:0;padding:8px 14px;border-radius:999px;background:var(--y);color:#091224;font:800 11.5px Barlow,sans-serif;letter-spacing:.12em;text-transform:uppercase}
+.copub-banner h3{margin:0 0 6px;font-size:20px;color:#fff}
+.copub-banner p{margin:0;color:var(--mute);font-size:15px;line-height:1.5}
+.copub-note{margin:10px auto 22px;color:var(--y);font:800 13px Barlow,sans-serif;letter-spacing:.14em;text-transform:uppercase}
+@media (max-width:780px){.copub-banner{flex-direction:column;align-items:flex-start;gap:12px;padding:20px}}
