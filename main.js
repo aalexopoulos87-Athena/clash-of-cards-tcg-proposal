@@ -144,7 +144,7 @@ var PHASES=[
     "turn":"TURN 1 · 1X ELIXIR",
     "isDouble":false,
     "pips":1,
-    "elxLabel":"1 Elixir (Auto-Ramp)",
+    "elxLabel":"1 / 10 Elixir (Auto-Ramp)",
     "heroLabel":"Barbarian King · Ready · Crown Leader: You",
     "crowns":0,
     "lanes":{
@@ -152,13 +152,13 @@ var PHASES=[
       "center":{"cls":"","status":"Opens when a Princess falls"},
       "right":{"cls":"","status":"Flips on Turn 3"}
     },
-    "cap":"Step 01 (Elixir Bar & Draw): Advance your physical purple Elixir Bar automatically each turn (ramping into late-game Double Elixir) and draw up to hand limit."
+    "cap":"Step 01 (Elixir Bar & Draw): Advance your 10-Elixir physical purple Elixir Bar automatically each turn (ramping up to 10 with late-game Double Elixir) and draw up to hand limit."
   },
   {
     "turn":"TURN 3 · SECRET FACE-DOWN DEPLOY",
     "isDouble":false,
     "pips":3,
-    "elxLabel":"3 Elixir (Auto-Ramp)",
+    "elxLabel":"3 / 10 Elixir (Auto-Ramp)",
     "heroLabel":"Barbarian King · Committed Face-Down",
     "crowns":0,
     "lanes":{
@@ -171,8 +171,8 @@ var PHASES=[
   {
     "turn":"TURN 4 · SIMULTANEOUS REVEAL",
     "isDouble":false,
-    "pips":4,
-    "elxLabel":"4 Elixir · Prediction Spells Flip",
+    "pips":6,
+    "elxLabel":"6 / 10 Elixir · Prediction Spells Flip",
     "heroLabel":"Priority Token Resolves On Reveal!",
     "crowns":1,
     "lanes":{
@@ -185,8 +185,8 @@ var PHASES=[
   {
     "turn":"CLASH PHASE · TOWER DAMAGE & CROWNS",
     "isDouble":true,
-    "pips":6,
-    "elxLabel":"MAX · 2X DOUBLE ELIXIR",
+    "pips":10,
+    "elxLabel":"10 / 10 · 2X DOUBLE ELIXIR",
     "heroLabel":"King Tower Destroyed: 3-Crown Win!",
     "crowns":3,
     "lanes":{
@@ -199,8 +199,8 @@ var PHASES=[
   {
     "turn":"LATE GAME · 2X DOUBLE ELIXIR",
     "isDouble":true,
-    "pips":6,
-    "elxLabel":"2X Double Elixir + Royal Wager",
+    "pips":10,
+    "elxLabel":"10 / 10 · 2X Double Elixir + Royal Wager",
     "heroLabel":"Champion Ability (2 Elixir): Iron Fist!",
     "crowns":2,
     "lanes":{
