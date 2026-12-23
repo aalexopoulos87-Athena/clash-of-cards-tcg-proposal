@@ -341,3 +341,45 @@ h3{font:400 clamp(20px,2.1vw,26px)/1.12 Anton,Impact,sans-serif;letter-spacing:.
 footer{padding:30px 24px 40px;text-align:center;font-size:12.5px;line-height:1.6;color:#93acd6;border-top:1px solid var(--line);background:#040B1A}
 footer b{display:block;color:#fff;letter-spacing:.14em;text-transform:uppercase;font-size:11px;margin-bottom:6px}
 @media (prefers-reduced-motion:reduce){*,*:before,*:after{animation:none!important;transition:none!important}}
+
+
+/* mobile zero-overlap polish (375px - 640px) */
+section[id]{scroll-margin-top:60px}
+@media (max-width:900px){
+  .road:before{display:none}
+}
+@media (max-width:640px){
+  .wrap{padding:0 16px}
+  .s{padding:68px 0}
+  .bar{padding:10px 14px}
+  .brand{gap:8px;font-size:10.5px;letter-spacing:.07em}
+  .brand img{height:24px}
+  .hero{padding:68px 0 0;min-height:auto}
+  .hero-grid{gap:20px;padding-top:8px}
+  .hero h1{font-size:clamp(38px,11vw,54px);margin:12px 0 10px}
+  .hero .tag{font-size:13.5px;letter-spacing:.12em}
+  .meta{gap:8px;margin-top:14px}
+  .pill{font-size:11px;padding:6px 11px}
+  .scrollcue{display:none}
+  .hfan{position:static;height:auto;display:grid;grid-template-columns:repeat(3,1fr);gap:10px;align-items:center;margin-top:8px;perspective:none}
+  .hfan .hc,.hfan .hc.mid,.hfan.in .hc,.hfan.in .hc.mid{position:static;left:auto;top:auto;width:100%;transform:none;opacity:1;border-radius:10px;box-shadow:0 12px 24px rgba(0,0,0,.48)}
+  .hfan .hc.mid{box-shadow:0 0 0 2px var(--y),0 14px 28px rgba(0,0,0,.58)}
+  .chase-track{height:68px;margin-top:14px}
+  .marquee{margin-top:8px;padding:8px 0 18px}
+  .mtrack img{height:112px}
+  .fan{position:static;height:auto;display:flex;flex-wrap:wrap;justify-content:center;gap:10px;margin-top:16px}
+  .fan .tcard,.fan .tcard:nth-child(1),.fan .tcard:nth-child(2),.fan .tcard:nth-child(3),.fan .tcard:nth-child(4),.fan .tcard:nth-child(5){position:static;left:auto;top:auto;width:calc(33.333% - 8px);transform:none;z-index:auto}
+  .arena-board{padding:14px}
+  .arena-lanes{gap:12px}
+  .lane.active{transform:none}
+  .step.on{transform:none}
+  .ab-wager-row{flex-direction:column;align-items:flex-start;gap:8px}
+  .sku-media{min-height:200px;padding:16px}
+  .sku-body{padding:16px 18px 20px}
+  .sku-top{flex-wrap:wrap;gap:6px}
+  .sku-price{font-size:26px}
+  .insert{padding:16px}
+  .insert .qr{grid-template-columns:80px 1fr;gap:12px}
+  .qrbox{width:80px;height:80px;padding:6px}
+  .contact{padding:76px 0 64px}
+}
