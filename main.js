@@ -37,51 +37,55 @@ if(sky){
 var CARDS={
   "king":{
     "name":"Barbarian King",
-    "role":"Clash Legend · Champion Zone",
-    "rarity":"Champion · CLH 001",
+    "role":"Clash Champion · Arena Leader",
+    "rarity":"Legendary · CLH 001",
     "cost":"4 Elixir",
     "hp":"10 HP",
     "dmg":"4 DMG",
+    "isChampion":true,
     "trigTitle":"On Reveal: Royal Rally",
-    "trigText":"When Barbarian King flips face-up into a lane, your other melee troops in that lane gain +1 DMG this turn.",
-    "ultTitle":"Champion Ability (Once Per Match · 2 Elixir): Iron Fist",
-    "ultText":"Summon 2 Barbarians into this lane, heal 3 HP, and gain +2 DMG for this turn's lane clash."
+    "trigText":"When revealed in a lane, your other melee troops here gain +1 DMG this turn.",
+    "ultTitle":"Champion Ability (2 Elixir · Once Per Match): Iron Fist",
+    "ultText":"Summon 2 Barbarians into this lane, heal 3 HP, and gain +2 DMG this turn."
   },
   "queen":{
     "name":"Archer Queen",
-    "role":"Clash Legend · Champion Zone",
-    "rarity":"Champion · CLH 002",
+    "role":"Clash Champion · Arena Marksman",
+    "rarity":"Legendary · CLH 002",
     "cost":"4 Elixir",
     "hp":"7 HP",
     "dmg":"4 DMG",
+    "isChampion":true,
     "trigTitle":"Ongoing: X-Bow Volley",
-    "trigText":"May target opposing troops or Towers in an adjacent Arena lane without leaving her bridge.",
-    "ultTitle":"Champion Ability (Once Per Match · 2 Elixir): Royal Cloak",
-    "ultText":"Cannot be targeted by opposing Spells or Towers this turn; deal 4 damage to any Princess or King Tower."
+    "trigText":"May target enemy troops or Towers in an adjacent Arena lane without leaving her lane.",
+    "ultTitle":"Champion Ability (2 Elixir · Once Per Match): Royal Cloak",
+    "ultText":"Untargetable by enemy Spells and Towers this turn; deal 4 damage to any Princess or King Tower."
   },
   "hog":{
     "name":"Hog Rider",
-    "role":"Troop · Bridge Runner",
+    "role":"Arena Troop · Bridge Runner",
     "rarity":"Epic · CLH 003",
     "cost":"3 Elixir",
     "hp":"6 HP",
     "dmg":"3 DMG",
+    "isChampion":false,
     "trigTitle":"On Reveal: Bridge Leap",
-    "trigText":"Bypasses defending ground troops when revealed face-up to strike the lane's Princess or King Tower directly.",
-    "ultTitle":"Deck Velocity: Fast Cycle (4x Playset)",
-    "ultText":"Low-cost pressure unit that punishes unguarded bridges and fuels fast draw-to-hand-limit tempo decks."
+    "trigText":"Bypasses defending ground troops on reveal to strike this lane's Princess or King Tower directly.",
+    "ultTitle":"Fast Cycle: Arena Pressure",
+    "ultText":"If you hold the Priority token on reveal, deal +1 bonus Tower damage."
   },
   "pekka":{
     "name":"P.E.K.K.A.",
-    "role":"Troop · Heavy Anchor",
+    "role":"Arena Troop · Heavy Tank",
     "rarity":"Epic · CLH 004",
     "cost":"6 Elixir",
     "hp":"11 HP",
     "dmg":"5 DMG",
+    "isChampion":false,
     "trigTitle":"Ongoing: Heavy Plate",
-    "trigText":"Reduces all incoming combat and Spell damage by 1 (minimum 1) while holding the lane.",
-    "ultTitle":"On Reveal: Unstoppable Cleave",
-    "ultText":"Deal 4 damage to an opposing unit in this lane; any excess damage carries straight to the lane's Tower."
+    "trigText":"Reduces all incoming combat and Spell damage by 1 (minimum 1).",
+    "ultTitle":"On Reveal: Butterfly Strike",
+    "ultText":"Deal 2 bonus damage to the highest-HP enemy troop in this lane."
   },
   "inferno":{
     "name":"Inferno Tower",
@@ -89,11 +93,12 @@ var CARDS={
     "rarity":"Legendary · CLH 005",
     "cost":"5 Elixir",
     "hp":"9 HP",
-    "dmg":"3 DMG",
-    "trigTitle":"Ongoing: Ramp Beam",
-    "trigText":"At the start of each turn's clash, Inferno Tower's beam ramps +2 DMG against the highest-HP attacker in its lane.",
-    "ultTitle":"On Reveal: Lock-On",
-    "ultText":"Immediately deal 2 DMG to the highest-cost opposing unit revealed in this lane; opposing units here cannot heal this turn."
+    "dmg":"2+ DMG",
+    "isChampion":false,
+    "trigTitle":"Ongoing: Escalating Beam",
+    "trigText":"Deals 2 DMG on Turn 1 in play, +2 DMG each turn it stays active (up to 6 DMG) to melt heavy tanks.",
+    "ultTitle":"Ongoing: Tower Guard",
+    "ultText":"Enemy troops in this lane must target Inferno Tower before damaging your Princess or King Tower."
   }
 };
 
@@ -122,6 +127,7 @@ function selectCard(key){
   ciTrigP.textContent=d.trigText;
   ciUltT.textContent=d.ultTitle;
   ciUltP.textContent=d.ultText;
+  if(ciUltT&&ciUltT.parentElement){ciUltT.parentElement.classList.toggle('ult',!!d.isChampion);}
 }
 
 rarFigs.forEach(function(fig){
