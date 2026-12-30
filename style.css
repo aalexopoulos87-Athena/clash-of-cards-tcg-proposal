@@ -155,11 +155,11 @@ h3{font:400 clamp(20px,2.1vw,26px)/1.12 Anton,Impact,sans-serif;letter-spacing:.
 .back{transform:rotateY(180deg);background:radial-gradient(circle at 50% 42%,#FFCC00 0 12%,#D43CE8 13% 28%,#1D56C4 29% 56%,#07132B 57% 100%);display:grid;place-items:center;border:6px solid #FFCC00}
 .back b{font:400 24px/1.05 LG,sans-serif;color:#fff;text-shadow:0 3px 0 #07132B;transform:rotate(-8deg);text-align:center}
 .back b small{display:block;font:800 10px Barlow,sans-serif;letter-spacing:.3em;margin-top:6px;color:var(--y)}
-.fan .tcard:nth-child(1){transform:translate(-148%,-46%) rotate(-14deg)}
-.fan .tcard:nth-child(2){transform:translate(-98%,-52%) rotate(-7deg)}
+.fan .tcard:nth-child(1){transform:translate(-148%,-46%) rotate(-14deg);z-index:1}
+.fan .tcard:nth-child(2){transform:translate(-98%,-52%) rotate(-7deg);z-index:2}
 .fan .tcard:nth-child(3){transform:translate(-50%,-56%);z-index:3;width:226px}
-.fan .tcard:nth-child(4){transform:translate(-2%,-52%) rotate(7deg)}
-.fan .tcard:nth-child(5){transform:translate(48%,-46%) rotate(14deg)}
+.fan .tcard:nth-child(4){transform:translate(-2%,-52%) rotate(7deg);z-index:2}
+.fan .tcard:nth-child(5){transform:translate(48%,-46%) rotate(14deg);z-index:1}
 @media (max-width:960px){.intro-grid{grid-template-columns:1fr}.fan{height:380px}.fan .tcard{width:146px}.fan .tcard:nth-child(3){width:176px}}
 @media (max-width:480px){.fan{height:290px}.fan .tcard{width:104px}.fan .tcard:nth-child(3){width:128px}}
 
