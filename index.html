@@ -10,7 +10,25 @@
 <title>Clash of Cards | Tabletop TCG Proposal for Supercell</title>
 <script>document.documentElement.classList.add('js');try{if(!localStorage.getItem('coc_email'))document.documentElement.classList.add('coc-locked')}catch(e){document.documentElement.classList.add('coc-locked')}</script>
 <link rel="preload" href="assets/fonts/lg.ttf" as="font" type="font/ttf" crossorigin>
-<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="style.css?v=20261230-root-update">
+<style id="digital-rewards-css">
+/* digital reward examples (concept) */
+.rewards{margin-top:76px}
+.rw-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;margin-top:34px}
+.rw-tile{border-radius:20px;overflow:hidden;background:linear-gradient(165deg,rgba(46,124,246,.14),rgba(7,19,43,.95));border:1px solid rgba(255,204,0,.28);display:flex;flex-direction:column;transition:transform .3s,border-color .3s}
+.rw-tile:hover{transform:translateY(-6px);border-color:rgba(255,204,0,.65)}
+.rw-media{position:relative;background:#081736;aspect-ratio:4/3;overflow:hidden}
+.rw-media img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .5s}
+.rw-tile:hover .rw-media img{transform:scale(1.04)}
+.rw-sample{position:absolute;right:10px;top:10px;padding:4px 9px;border-radius:6px;background:rgba(7,19,43,.82);border:1px solid rgba(255,204,0,.6);color:var(--y);font:800 10.5px Barlow,sans-serif;letter-spacing:.16em}
+.rw-body{padding:18px 20px 22px;display:flex;flex-direction:column;flex:1}
+.rw-body small{font:800 11.5px Barlow,sans-serif;letter-spacing:.16em;text-transform:uppercase;color:var(--bl)}
+.rw-body h3{margin:6px 0 0;color:#fff}
+.rw-body p{margin:8px 0 16px;color:var(--mute);font-size:15px}
+.rw-tag{align-self:flex-start;margin-top:auto;padding:6px 12px;border-radius:999px;background:rgba(255,204,0,.12);border:1px dashed rgba(255,204,0,.6);color:var(--y);font:800 11px Barlow,sans-serif;letter-spacing:.12em;text-transform:uppercase}
+@media (max-width:980px){.rw-grid{grid-template-columns:repeat(2,1fr)}}
+@media (max-width:600px){.rw-grid{grid-template-columns:1fr;gap:18px}.rewards{margin-top:56px}}
+</style>
 </head>
 <body>
 <header class="bar">
@@ -131,13 +149,14 @@
         <div class="pillar rv" style="--d:2"><h3>Collector chase &amp; weekly LGS play</h3><p>Premium chase tiers (Evolution Foils, Star-Level Gold Borders, Full-Art Champions, and Secret Crown Rares) paired with Supercell ID in-game currency pack codes (Gems and Gold) and weekly local store leagues.</p></div>
       </div>
       <div>
-        <div class="k" style="justify-content:center">5-Card Launch Showcase (SAMPLE)</div>
+        <div class="k" style="justify-content:center">6-Card Launch Showcase (SAMPLE)</div>
         <div class="fan">
-          <figure class="tcard flip" style="--d:3"><div class="flip-in"><img class="face front" src="assets/cards/pekka.webp" alt="P.E.K.K.A. Sample TCG card" width="750" height="1050" loading="lazy" decoding="async"><div class="face back" aria-hidden="true"><b>Clash of Cards<small>TCG</small></b></div></div></figure>
-          <figure class="tcard flip" style="--d:1"><div class="flip-in"><img class="face front" src="assets/cards/archer_queen.webp" alt="Archer Queen Sample TCG card" width="750" height="1050" loading="lazy" decoding="async"><div class="face back" aria-hidden="true"><b>Clash of Cards<small>TCG</small></b></div></div></figure>
+          <figure class="tcard flip" style="--d:4"><div class="flip-in"><img class="face front" src="assets/cards/pekka.webp" alt="P.E.K.K.A. Sample TCG card" width="750" height="1050" loading="lazy" decoding="async"><div class="face back" aria-hidden="true"><b>Clash of Cards<small>TCG</small></b></div></div></figure>
+          <figure class="tcard flip" style="--d:2"><div class="flip-in"><img class="face front" src="assets/cards/archer_queen.webp" alt="Archer Queen Sample TCG card" width="750" height="1050" loading="lazy" decoding="async"><div class="face back" aria-hidden="true"><b>Clash of Cards<small>TCG</small></b></div></div></figure>
           <figure class="tcard flip" style="--d:0"><div class="flip-in"><img class="face front" src="assets/cards/barbarian_king.webp" alt="Barbarian King Sample TCG card" width="750" height="1050" loading="lazy" decoding="async"><div class="face back" aria-hidden="true"><b>Clash of Cards<small>TCG</small></b></div></div></figure>
-          <figure class="tcard flip" style="--d:2"><div class="flip-in"><img class="face front" src="assets/cards/hog_rider.webp" alt="Hog Rider Sample TCG card" width="750" height="1050" loading="lazy" decoding="async"><div class="face back" aria-hidden="true"><b>Clash of Cards<small>TCG</small></b></div></div></figure>
-          <figure class="tcard flip" style="--d:4"><div class="flip-in"><img class="face front" src="assets/cards/inferno_tower.webp" alt="Inferno Tower Sample TCG card" width="750" height="1050" loading="lazy" decoding="async"><div class="face back" aria-hidden="true"><b>Clash of Cards<small>TCG</small></b></div></div></figure>
+          <figure class="tcard flip" style="--d:0"><div class="flip-in"><img class="face front" src="assets/cards/hog_rider.webp" alt="Hog Rider Sample TCG card" width="750" height="1050" loading="lazy" decoding="async"><div class="face back" aria-hidden="true"><b>Clash of Cards<small>TCG</small></b></div></div></figure>
+          <figure class="tcard flip" style="--d:2"><div class="flip-in"><img class="face front" src="assets/cards/inferno_tower.webp" alt="Inferno Tower Sample TCG card" width="750" height="1050" loading="lazy" decoding="async"><div class="face back" aria-hidden="true"><b>Clash of Cards<small>TCG</small></b></div></div></figure>
+          <figure class="tcard flip" style="--d:4"><div class="flip-in"><img class="face front" src="assets/cards/fireball.webp" alt="Fireball Sample TCG spell card" width="750" height="1050" loading="lazy" decoding="async"><div class="face back" aria-hidden="true"><b>Clash of Cards<small>TCG</small></b></div></div></figure>
         </div>
         <p class="cap"><b>SAMPLE</b> concept cards. All stats, costs, and mechanics subject to playtesting and Supercell approval</p>
       </div>
@@ -148,13 +167,14 @@
 <section class="s" id="cards">
   <div class="wrap">
     <div class="k rv"><span class="marker">2</span>Interactive card showcase</div>
-    <h2 class="rv" style="--d:1">Champions, Troops &amp; <span class="y">Defenses.</span></h2>
+    <h2 class="rv" style="--d:1">Champions, Troops, <span class="y">Spells &amp; Defenses.</span></h2>
     <div class="tape"></div>
     <p class="lead rv">Iconic Clash Legends, Troops, and Buildings built around clean On Reveal and Ongoing keywords, plus a once-per-match Champion Ability costing Elixir. Hover to tilt in 3D or click any card below to inspect its full breakdown.</p>
     <div class="tiers rv">
       <span style="--t:var(--l)">Clash Legends (Champions)</span>
       <span style="--t:var(--ep)">Core Troops</span>
       <span style="--t:var(--fire)">Arena Defenses</span>
+      <span style="--t:var(--fire)">Arena Spells</span>
       <span style="--t:var(--g)">On Reveal &amp; Ongoing</span>
       <span style="--t:var(--b)">Champion Abilities</span>
     </div>
@@ -179,6 +199,10 @@
       <figure class="rv" data-card="inferno" style="--d:4;--t:var(--fire)">
         <div class="card"><img src="assets/cards/inferno_tower.webp" alt="Inferno Tower Sample card" width="750" height="1050" loading="lazy"></div>
         <figcaption><b>Inferno Tower</b><i>Defense &middot; Ongoing</i></figcaption>
+      </figure>
+      <figure class="rv" data-card="fireball" style="--d:5;--t:var(--fire)">
+        <div class="card"><img src="assets/cards/fireball.webp" alt="Fireball Sample spell card" width="750" height="1050" loading="lazy"></div>
+        <figcaption><b>Fireball</b><i>Spell &middot; Area Damage</i></figcaption>
       </figure>
     </div>
 
@@ -422,6 +446,69 @@
           <div class="rv" style="--d:3"><b>04 Redeem</b><p>Claim Gems &amp; Gold.</p></div>
         </div>
       </div>
+    </div>
+
+    <div class="rewards" id="digital-rewards">
+      <div class="k rv"><span class="marker">+</span>Digital rewards</div>
+      <h3 class="rv" style="--d:1;font:400 clamp(28px,3.8vw,48px)/1 LG,sans-serif">Six ways to <span class="y">redeem the pack.</span></h3>
+      <p class="lead rv" style="--d:2">Concept examples of in-game digital rewards players could unlock with the code inside physical Clash of Cards packs, each tied back to the trading cards, booster packs, and foil chase.</p>
+      <div class="rw-grid">
+        <article class="rw-tile rv">
+          <div class="rw-media"><img src="assets/img/reward-gold-barbarian-king-skin.webp" alt="Golden Barbarian King hero skin concept with floating gold trading cards" width="960" height="720" loading="lazy"><span class="rw-sample">SAMPLE</span></div>
+          <div class="rw-body">
+            <small>Clash of Clans &middot; Hero skin</small>
+            <h3>Golden Barbarian King Skin</h3>
+            <p>A gleaming all-gold Barbarian King hero skin with foil-style sparkle, a premium cosmetic for your Clash of Clans village.</p>
+            <span class="rw-tag">Redeem with code in pack</span>
+          </div>
+        </article>
+        <article class="rw-tile rv" style="--d:1">
+          <div class="rw-media"><img src="assets/img/reward-king-tower-card-shot.webp" alt="King Tower skin concept firing a Clash trading card" width="960" height="720" loading="lazy"><span class="rw-sample">SAMPLE</span></div>
+          <div class="rw-body">
+            <small>Clash Royale &middot; Tower skin</small>
+            <h3>Trading Card King Tower</h3>
+            <p>A King Tower skin whose cannon fires a Clash trading card instead of a cannonball, with a golden trail behind every shot.</p>
+            <span class="rw-tag">Redeem with code in pack</span>
+          </div>
+        </article>
+        <article class="rw-tile rv" style="--d:2">
+          <div class="rw-media"><img src="assets/img/reward-foil-card-emote.webp" alt="Barbarian King emote concept holding a holographic foil card" width="800" height="800" loading="lazy"><span class="rw-sample">SAMPLE</span></div>
+          <div class="rw-body">
+            <small>Clash Royale &middot; Animated emote</small>
+            <h3>Foil Card Flip Emote</h3>
+            <p>An animated emote of the Barbarian King proudly showing off a shimmering holographic foil card during battle.</p>
+            <span class="rw-tag">Redeem with code in pack</span>
+          </div>
+        </article>
+        <article class="rw-tile rv">
+          <div class="rw-media"><img src="assets/img/reward-battle-banner.webp" alt="Battle Banner concept with foil trading cards and the Archer Queen" width="960" height="720" loading="lazy"><span class="rw-sample">SAMPLE</span></div>
+          <div class="rw-body">
+            <small>Clash Royale &middot; Battle Banner</small>
+            <h3>Clash of Cards Battle Banner</h3>
+            <p>A Battle Banner with a fan of foil trading cards, shown at the start of each battle and on your player profile.</p>
+            <span class="rw-tag">Redeem with code in pack</span>
+          </div>
+        </article>
+        <article class="rw-tile rv" style="--d:1">
+          <div class="rw-media"><img src="assets/img/reward-coc-card-scenery.webp" alt="Clash of Clans scenery concept styled as a trading card playmat" width="960" height="720" loading="lazy"><span class="rw-sample">SAMPLE</span></div>
+          <div class="rw-body">
+            <small>Clash of Clans &middot; Scenery</small>
+            <h3>Card Collector Scenery</h3>
+            <p>A village scenery that turns your base into a trading card playmat, with card tiles, booster packs, and treasure chests.</p>
+            <span class="rw-tag">Redeem with code in pack</span>
+          </div>
+        </article>
+        <article class="rw-tile rv" style="--d:2">
+          <div class="rw-media"><img src="assets/img/reward-booster-chest-card-back.webp" alt="Booster pack styled chest concept with foil cards and a card back" width="960" height="720" loading="lazy"><span class="rw-sample">SAMPLE</span></div>
+          <div class="rw-body">
+            <small>Clash Royale &middot; Chest and card back</small>
+            <h3>Booster Chest and Card Back</h3>
+            <p>A booster pack styled reward chest bursting with foil cards, plus a matching trading card back cosmetic.</p>
+            <span class="rw-tag">Redeem with code in pack</span>
+          </div>
+        </article>
+      </div>
+      <p class="cap"><b>SAMPLE</b> concept digital rewards, subject to Supercell license and brand approval</p>
     </div>
 
     <h3 class="rv" style="margin-top:72px;font:400 clamp(28px,3.8vw,48px)/1 LG,sans-serif">A two-way <span class="y">Clash flywheel.</span></h3>
@@ -704,6 +791,6 @@ html.coc-locked body>section,html.coc-locked body>footer,html.coc-locked body>he
   }catch(e){try{document.documentElement.classList.remove('coc-locked');}catch(x){}}
 })();
 </script>
-<script src="main.js" defer></script>
+<script src="main.js?v=20261230-root-update" defer></script>
 </body>
 </html>

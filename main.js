@@ -99,6 +99,20 @@ var CARDS={
     "trigText":"Deals 2 DMG on its first turn in play, +2 DMG each turn it stays locked on (up to 6 DMG) to melt heavy tanks.",
     "ultTitle":"Ongoing: Tower Guard",
     "ultText":"Enemy troops in this lane must target Inferno Tower before damaging your Princess or King Tower."
+  },
+  "fireball":{
+    "name": "Fireball",
+    "role": "Arena Spell · Area Damage",
+    "rarity": "Rare · CLH 006",
+    "cost": "4 Elixir",
+    "hp": "Air & Ground",
+    "dmg": "Area DMG",
+    "isChampion": false,
+    "isSpell": true,
+    "trigTitle": "Spell: Fireball",
+    "trigText": "Incinerates a small area, dealing high damage to air and ground enemies and knocking them back.",
+    "ultTitle": "Crown Towers: Reduced Tower Damage",
+    "ultText": "Deals reduced damage to Crown Towers."
   }
 };
 
@@ -122,6 +136,8 @@ function selectCard(key){
   ciRarity.textContent=d.rarity;
   ciCost.textContent=d.cost;
   ciHp.textContent=d.hp;
+  var hpLabel=ciHp.parentElement.querySelector('b');
+  if(hpLabel)hpLabel.textContent=d.isSpell?'Targets:':'Health:';
   ciDmg.textContent=d.dmg;
   ciTrigT.textContent=d.trigTitle;
   ciTrigP.textContent=d.trigText;
@@ -286,4 +302,84 @@ function onScroll(){
 window.addEventListener('scroll',function(){if(!ticking){ticking=true;requestAnimationFrame(onScroll);}},{passive:true});
 window.addEventListener('resize',onScroll);
 onScroll();
+/* Touch devices: automatic and tap equivalents of desktop hover effects */
+var touchMotion=window.matchMedia&&window.matchMedia('(hover: none), (pointer: coarse)');
+var motionPref=window.matchMedia&&window.matchMedia('(prefers-reduced-motion: reduce)');
+function touchItems(){return [].slice.call(document.querySelectorAll('.sku-card,.prodrow img,.unl figure,.rar .card,.rw-tile,.wager-btn,.step'));}
+var touchRunning=new WeakMap();
+function playTouch(el,delay){
+  if(!el.animate||(motionPref&&motionPref.matches))return;
+  var previous=touchRunning.get(el);
+  if(previous)previous.forEach(function(a){try{a.cancel();}catch(e){}});
+  var frames;
+  if(el.matches('.rar .card')){
+    frames=[
+      {transform:'perspective(800px) rotateX(0deg) rotateY(0deg)',offset:0},
+      {transform:'perspective(800px) rotateX(4deg) rotateY(-8deg)',offset:.3},
+      {transform:'perspective(800px) rotateX(-3deg) rotateY(8deg)',offset:.65},
+      {transform:'perspective(800px) rotateX(0deg) rotateY(0deg)',offset:1}
+    ];
+  }else if(el.matches('.prodrow img')){
+    frames=[
+      {translate:'0 0',rotate:'0deg',offset:0},
+      {translate:'0 -8px',rotate:'-2deg',offset:.45},
+      {translate:'0 0',rotate:'0deg',offset:1}
+    ];
+  }else if(el.matches('.wager-btn,.step')){
+    frames=[
+      {boxShadow:'0 0 0 0 rgba(255,204,0,0)',offset:0},
+      {boxShadow:'0 0 0 2px rgba(255,204,0,.55)',offset:.45},
+      {boxShadow:'0 0 0 0 rgba(255,204,0,0)',offset:1}
+    ];
+  }else{
+    var lift=el.matches('.unl figure')?-5:-6;
+    frames=[
+      {translate:'0 0',borderColor:getComputedStyle(el).borderColor,offset:0},
+      {translate:'0 '+lift+'px',borderColor:'rgba(255,204,0,.65)',offset:.45},
+      {translate:'0 0',borderColor:getComputedStyle(el).borderColor,offset:1}
+    ];
+  }
+  var opts={duration:1200,delay:delay||0,easing:'ease-in-out',fill:'none'};
+  var list=[el.animate(frames,opts)];
+  if(el.matches('.rw-tile')){
+    var im=el.querySelector('.rw-media img');
+    if(im)list.push(im.animate([{transform:'scale(1)'},{transform:'scale(1.04)',offset:.45},{transform:'scale(1)'}],opts));
+  }
+  touchRunning.set(el,list);
+  list.forEach(function(a){a.onfinish=function(){};});
+}
+if(touchMotion&&touchMotion.matches&&!reduce){
+  var touchEls=touchItems();
+  if('IntersectionObserver' in window){
+    var touchObserver=new IntersectionObserver(function(entries){
+      entries.forEach(function(en){
+        if(en.isIntersecting){
+          playTouch(en.target,900);
+          touchObserver.unobserve(en.target);
+        }
+      });
+    },{rootMargin:'0px 0px -8% 0px',threshold:0.1});
+    touchEls.forEach(function(el){touchObserver.observe(el);});
+  }
+  touchEls.forEach(function(el){
+    el.addEventListener('click',function(){playTouch(el,0);});
+  });
+}
+
+/* Keep motion preferences in sync if the visitor changes them while reading */
+if(motionPref){
+  var syncMotion=function(){
+    reduce=motionPref.matches;
+    if(reduce){
+      targets.forEach(function(e){e.classList.add('in');});
+      touchItems().forEach(function(el){
+        var list=touchRunning.get(el);
+        if(list)list.forEach(function(a){try{a.cancel();}catch(e){}});
+      });
+    }
+  };
+  if(motionPref.addEventListener)motionPref.addEventListener('change',syncMotion);
+  else if(motionPref.addListener)motionPref.addListener(syncMotion);
+}
+
 })();
