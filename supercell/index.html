@@ -114,20 +114,9 @@
 <style id="signoff-css">
 .hero .tag{text-transform:none;letter-spacing:.01em;font-weight:600;font-size:clamp(16px,1.55vw,20px);line-height:1.4;max-width:560px}
 .hero-actions{display:flex;flex-wrap:wrap;align-items:center;gap:12px;margin-top:20px}
-.signoff-cta,.signoff-secondary{display:inline-flex;align-items:center;justify-content:center;padding:12px 20px;border-radius:10px;font:800 14px/1.2 Barlow,sans-serif;letter-spacing:.06em;text-transform:uppercase;text-decoration:none;border:1.5px solid var(--y)}
-.signoff-cta{background:var(--y);color:#07132B}
+.signoff-secondary{display:inline-flex;align-items:center;justify-content:center;padding:12px 20px;border-radius:10px;font:800 14px/1.2 Barlow,sans-serif;letter-spacing:.06em;text-transform:uppercase;text-decoration:none;border:1.5px solid var(--y)}
 .signoff-secondary{color:#fff;border-color:rgba(255,255,255,.45);background:rgba(7,19,43,.35)}
-.signoff-cta:focus-visible,.signoff-secondary:focus-visible{outline:3px solid #fff;outline-offset:3px}
-.signoff-copy{max-width:760px;margin:20px auto 0;color:#fff;font-size:clamp(18px,2vw,22px);line-height:1.45}
-.signoff-steps{list-style:none;padding:0;margin:36px auto 0;max-width:1040px;display:grid;grid-template-columns:repeat(3,1fr);gap:18px;text-align:left}
-.signoff-steps li{padding:22px;border-radius:16px;background:rgba(255,255,255,.07);border:1px solid var(--line)}
-.signoff-steps li>b{color:var(--y);font:800 13px Barlow,sans-serif;letter-spacing:.14em}
-.signoff-steps h3{margin:8px 0;color:#fff;font-size:21px}
-.signoff-steps p{margin:0;color:var(--mute);font-size:15px;line-height:1.5}
-.signoff-closing{max-width:700px;margin:28px auto 0;color:#fff;font-size:17px;line-height:1.5}
-.signoff-actions{justify-content:center}
-#contact{scroll-margin-top:55px}
-@media(max-width:760px){.signoff-steps{grid-template-columns:1fr;gap:12px;margin-top:26px}.signoff-steps li{padding:18px}}
+.signoff-secondary:focus-visible{outline:3px solid #fff;outline-offset:3px}
 @media(min-width:921px){
 .hero h1{font-size:clamp(42px,5.7vw,82px);margin:12px 0 10px}
 .hero-logo{width:min(230px,20vw);margin-bottom:6px}
@@ -139,7 +128,7 @@
 .hero h1{font-size:42px;margin:10px 0 8px}
 .hero .tag{font-size:15px}
 }
-@media(max-width:480px){#top .hero-actions{gap:8px}#top .signoff-cta,#top .signoff-secondary{padding:11px 12px;font-size:12px;letter-spacing:.02em}}
+@media(max-width:480px){#top .hero-actions{gap:8px}#top .signoff-secondary{padding:11px 12px;font-size:12px;letter-spacing:.02em}}
 </style>
 </head>
 <body>
@@ -153,8 +142,6 @@
     <a href="#products">Products</a>
     <a href="#synergy">Physical + Digital</a>
     <a href="#roadmap">Roadmap</a>
-    <a href="#track-record">Our Team</a>
-    <a href="#contact">Next Steps</a>
   </nav>
   <span class="progress" id="progress"></span>
 </header>
@@ -186,7 +173,7 @@
         <div class="ttag rv" style="--d:1">For Supercell approval</div>
         <h1 class="rv" style="--d:2">Bring <span class="y">Clash of Cards</span> to the table.</h1>
         <div class="tag rv" style="--d:3">Our team proposes a physical TCG that brings your players together and takes Clash into retail stores and local game shops.</div>
-        <div class="hero-actions rv" style="--d:5"><a class="signoff-cta" href="#contact">See proposed next steps</a><a href="#cards" class="signoff-secondary">View sample cards</a></div>
+        <div class="hero-actions rv" style="--d:5"><a href="#cards" class="signoff-secondary">View sample cards</a></div>
         <div class="meta rv" style="--d:4">
           <span class="pill hot">For licensing approval</span>
           <span class="pill">Brand partnership</span>
@@ -687,7 +674,7 @@
   </div>
 </section>
 
-<section class="s" id="roadmap">
+<section class="s alt" id="roadmap">
   <div class="wrap">
     <div class="k rv"><span class="marker">6</span>Our proposed expansion roadmap</div>
     <h2 class="rv" style="--d:1">A new Clash set<br><span class="y">every season.</span></h2>
@@ -698,91 +685,6 @@
       <div style="--t:var(--e)"><small>SET 2 &middot; SEASON 2</small><h3>Evolutions Unleashed</h3><p>Introduces card Evolutions with cycle-triggered powered-up forms, Evolution Foil chase variants, and fresh face-down spell prediction combos.</p></div>
       <div style="--t:var(--b)"><small>SET 3 &middot; SEASON 3</small><h3>Dark Elixir &amp; Walls</h3><p>Expands across the wider Clash universe by introducing Dark Elixir, defensive Walls, and Siege Machines as deliberate new set mechanics.</p></div>
       <div style="--t:var(--g)"><small>SET 4 &middot; SEASON 4</small><h3>Clan Wars / 2v2 Leagues</h3><p>Dedicated multiplayer 2v2 Arena formats, cooperative Clan War local store kits, and seasonal regional championship circuits.</p></div>
-    </div>
-  </div>
-</section>
-
-<section class="s alt" id="track-record">
-  <div class="wrap">
-    <div class="k rv"><span class="marker">7</span>Our team &amp; track record</div>
-    <h2 class="rv" style="--d:1;margin-bottom:30px">One team, from design <span class="y">to shelf.</span></h2>
-    <div class="track-grid">
-      <div class="track ceo rv">
-        <div class="track-head">
-          <div class="badge ceo">CEO</div>
-          <div>
-            <h3>Garett Kiley</h3>
-            <div class="role-sub">Chief Executive Officer</div>
-          </div>
-        </div>
-        <ul class="tr-list">
-          <li><b>Co-Founder &amp; Studio Leadership.</b> Co-founder and Chief Executive Officer, leading corporate strategy, licensing partnerships, and studio execution.</li>
-          <li><b>Rising Empire Studios &amp; Alpha Clash.</b> Partner at Rising Empire Studios, supporting the launch, publishing, and expansion of the Alpha Clash TCG across hobby retail and player communities.</li>
-          <li><b>Licensing &amp; Licensor Relations.</b> Directs licensor relations and commercial execution across our licensed TCG slate.</li>
-          <li><b>Coordinated Execution.</b> Works with Alexander Alexopoulos on global retail and organized play and with Ridge Kiley on creative game design, coordinating our team's work with Supercell.</li>
-        </ul>
-      </div>
-
-      <div class="track coo rv" style="--d:1">
-        <div class="track-head">
-          <div class="badge coo">COO</div>
-          <div>
-            <h3>Alexander Alexopoulos</h3>
-            <div class="role-sub">Chief Operating Officer</div>
-          </div>
-        </div>
-        <ul class="tr-list">
-          <li><b>Jasco Games &amp; UVS Games.</b> Served as Chief Operating Officer of Jasco Games and then Vice President of UVS Games after Jasco became UVS.</li>
-          <li><b>My Hero Academia TCG.</b> Masterminded and created the My Hero Academia TCG at Jasco Games, where Jasco became the first American company to draw original art based on the Studio Bones anime.</li>
-          <li><b>Bandai TCG Programs.</b> Led Bandai TCG programs across both Canada and the US (organized play, convention and judge programs, plus Canadian distribution for One Piece, Digimon, and Dragon Ball Super, 2022 onward).</li>
-          <li><b>Disney Lorcana.</b> Helped create Disney Lorcana's organized play (2024).</li>
-          <li><b>Carta Magica &amp; Learn2Spiel.</b> CEO of Carta Magica and Learn2Spiel, operating brick-and-mortar TCG game stores and organized play communities where players build decks and compete every week.</li>
-        </ul>
-      </div>
-
-      <div class="track cco rv" style="--d:2">
-        <div class="track-head">
-          <div class="badge cco">CCO</div>
-          <div>
-            <h3>Ridge Kiley</h3>
-            <div class="role-sub">Chief Creative Officer</div>
-          </div>
-        </div>
-        <ul class="tr-list">
-          <li><b>Creator of Alpha Clash.</b> Creator of Alpha Clash, an original hero-based TCG, and CEO of Rising Empire Studios.</li>
-          <li><b>Game Design &amp; Set Architecture.</b> Leads core TCG engine design, set mechanics, rarity curves, and collector chase architecture across our original and licensed TCG projects.</li>
-          <li><b>Global Retail &amp; Distribution Track Record.</b> Proven track record taking an original TCG from creative concept through global hobby distribution, retail store shelves, and active player communities.</li>
-          <li><b>Complete Design-to-Shelf Leadership.</b> Works with Garett on commercial execution and Alex on retail and organized play, giving Supercell one accountable team from game design to weekly LGS play.</li>
-        </ul>
-      </div>
-    </div>
-
-    <div class="license-banner rv" style="--d:3">
-      <div class="license-tag">Supercell brand partnership</div>
-      <div>
-        <h3>One team responsible for delivery</h3>
-        <p>Our team takes responsibility for TCG design, retail and hobby distribution, and weekly local game store organized play. We will work closely with Supercell's licensing and brand teams to keep every product true to Clash.</p>
-      </div>
-    </div>
-  </div>
-</section>
-
-<section class="contact" id="contact">
-  <div class="wrap">
-    <div class="k rv" style="justify-content:center">Approval and next steps</div>
-    <h2 class="rv" style="--d:1">Our request to <span class="y">Supercell.</span></h2>
-    <p class="signoff-copy rv" style="--d:1">We are seeking Supercell's approval to begin a licensing agreement for Clash of Cards and proceed to the first design review.</p>
-    <ol class="signoff-steps rv" style="--d:2">
-      <li><b>01</b><h3>Begin licensing</h3><p>We confirm the licensing scope and identify contacts on Supercell's licensing, legal, and brand teams.</p></li>
-      <li><b>02</b><h3>Start design review</h3><p>Our team submits the core game, sample cards, and product packaging for your review.</p></li>
-      <li><b>03</b><h3>Align on cosmetics and launch</h3><p>We agree on the cosmetic in-game tie-ins and a launch plan for retail and local game stores.</p></li>
-    </ol>
-    <p class="signoff-closing rv" style="--d:2">We welcome your sign-off to proceed, and our team is ready to schedule a kickoff with the relevant Supercell teams.</p>
-    <div class="who rv" style="--d:3">
-      <div>
-        <b>Alexander Alexopoulos</b>
-        <i>Chief Operating Officer<br>Contact for our team</i>
-      </div>
     </div>
   </div>
 </section>
@@ -856,7 +758,7 @@ html.coc-locked body>section,html.coc-locked body>footer,html.coc-locked body>he
   var pageOpenedAt=new Date().toISOString();
   var vid=uuid(), openedAt=null, openedMs=0;
   var locked=true, totalActive=0, lastTick=0, sections=[], spent={}, inView=new Set(), lastSentActive=-1, sealed=null, maxScroll=0;
-  var LABELS={top:'Hero / cover',opportunity:'The opportunity',proposal:'The proposal',cards:'Cards',gameplay:'Gameplay',products:'Products',synergy:'Clash universe synergy',roadmap:'Roadmap','track-record':'Track record',contact:'Contact'};
+  var LABELS={top:'Hero / cover',opportunity:'The opportunity',proposal:'The proposal',cards:'Cards',gameplay:'Gameplay',products:'Products',synergy:'Clash universe synergy',roadmap:'Roadmap'};
   var enc=null;
   var cryptoReady=(function(){
     try{
