@@ -121,6 +121,20 @@ var CARDS={
     "trigText":"Deals 2 DMG on its first turn in play, +2 DMG each turn it stays locked on (up to 6 DMG) to melt heavy tanks.",
     "ultTitle":"Ongoing: Tower Guard",
     "ultText":"Enemy troops in this lane must target Inferno Tower before damaging your Princess or King Tower."
+  },
+  "fireball":{
+    "name": "Fireball",
+    "role": "Arena Spell · Area Damage",
+    "rarity": "Rare · CLH 006",
+    "cost": "4 Elixir",
+    "hp": "Air & Ground",
+    "dmg": "Area DMG",
+    "isChampion": false,
+    "isSpell": true,
+    "trigTitle": "Spell: Fireball",
+    "trigText": "Incinerates a small area, dealing high damage to air and ground enemies and knocking them back.",
+    "ultTitle": "Crown Towers: Reduced Tower Damage",
+    "ultText": "Deals reduced damage to Crown Towers."
   }
 };
 
@@ -144,6 +158,8 @@ function selectCard(key){
   ciRarity.textContent=d.rarity;
   ciCost.textContent=d.cost;
   ciHp.textContent=d.hp;
+  var hpLabel=ciHp.parentElement.querySelector('b');
+  if(hpLabel)hpLabel.textContent=d.isSpell?'Targets:':'Health:';
   ciDmg.textContent=d.dmg;
   ciTrigT.textContent=d.trigTitle;
   ciTrigP.textContent=d.trigText;

@@ -454,3 +454,56 @@ section[id]{scroll-margin-top:60px}
     .js .fan .tcard.flip.in:nth-child(5){animation:fanSpreadFromLeft 1s cubic-bezier(.2,.8,.2,1) both}
   }
 }
+
+/* Supercell: six-card showcase with Fireball spell */
+.rar{grid-template-columns:repeat(6,minmax(0,1fr));gap:16px}
+@media (max-width:1160px){.rar{grid-template-columns:repeat(3,minmax(0,1fr));gap:24px 18px}}
+@media (max-width:560px){.rar{grid-template-columns:repeat(2,minmax(0,1fr));gap:16px 12px}}
+
+@media (min-width:961px){
+  .intro-grid{grid-template-columns:1fr;gap:36px}
+  .intro-grid>div:first-child{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:32px}
+  .intro-grid>div:first-child .pillar{margin-bottom:0}
+}
+
+@media (min-width:961px){
+  .fan{width:100%;max-width:1120px;margin-left:auto;margin-right:auto;height:auto;aspect-ratio:3.7/1}
+  .fan .tcard:nth-child(n){width:17cqw;left:50%;top:50%}
+  .fan .tcard:nth-child(1){transform:translate(-282.35%,-43%) rotate(-10deg);z-index:1}
+  .fan .tcard:nth-child(2){transform:translate(-189.41%,-49%) rotate(-6deg);z-index:2}
+  .fan .tcard:nth-child(3){transform:translate(-96.47%,-52%) rotate(-2deg);z-index:3}
+  .fan .tcard:nth-child(4){transform:translate(-3.53%,-52%) rotate(2deg);z-index:3}
+  .fan .tcard:nth-child(5){transform:translate(89.41%,-49%) rotate(6deg);z-index:2}
+  .fan .tcard:nth-child(6){transform:translate(182.35%,-43%) rotate(10deg);z-index:1}
+}
+@media (prefers-reduced-motion:no-preference){
+  @media (min-width:961px){
+    .js .fan .tcard.flip:not(.in):nth-child(1){transform:translate(-137.50%,-43%) rotate(-2.50deg)}
+    .js .fan .tcard.flip:not(.in):nth-child(2){transform:translate(-102.50%,-49%) rotate(-1.50deg)}
+    .js .fan .tcard.flip:not(.in):nth-child(3){transform:translate(-67.50%,-52%) rotate(-0.50deg)}
+    .js .fan .tcard.flip:not(.in):nth-child(4){transform:translate(-32.50%,-52%) rotate(0.50deg)}
+    .js .fan .tcard.flip:not(.in):nth-child(5){transform:translate(2.50%,-49%) rotate(1.50deg)}
+    .js .fan .tcard.flip:not(.in):nth-child(6){transform:translate(37.50%,-43%) rotate(2.50deg)}
+  }
+  @media (min-width:641px) and (max-width:960px){
+    .js .fan .tcard.flip.in{animation:fanSpreadCenter 1s cubic-bezier(.2,.8,.2,1) both}
+  }
+  @media (max-width:640px){
+    .js .fan .tcard.flip.in:nth-child(6){animation:fanSpreadFromLeft 1s cubic-bezier(.2,.8,.2,1) both}
+  }
+}
+
+@media (min-width:641px) and (max-width:960px){
+  .fan{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px 24px;height:auto;padding:18px 8px;container-type:inline-size}
+  .js .fan .tcard.flip:nth-child(n),.fan .tcard:nth-child(n){position:relative;left:auto;top:auto;width:84%;justify-self:center}
+    .js .fan .tcard.flip:nth-child(1),.fan .tcard:nth-child(1){transform:translateY(4px) rotate(-4deg);z-index:1}
+    .js .fan .tcard.flip:nth-child(2),.fan .tcard:nth-child(2){transform:translateY(0px) rotate(0deg);z-index:2}
+    .js .fan .tcard.flip:nth-child(3),.fan .tcard:nth-child(3){transform:translateY(4px) rotate(4deg);z-index:1}
+    .js .fan .tcard.flip:nth-child(4),.fan .tcard:nth-child(4){transform:translateY(4px) rotate(-4deg);z-index:1}
+    .js .fan .tcard.flip:nth-child(5),.fan .tcard:nth-child(5){transform:translateY(0px) rotate(0deg);z-index:2}
+    .js .fan .tcard.flip:nth-child(6),.fan .tcard:nth-child(6){transform:translateY(4px) rotate(4deg);z-index:1}
+}
+
+@media (max-width:640px){
+  .fan .tcard:nth-child(6){position:static;left:auto;top:auto;width:calc(33.333% - 8px);transform:none;z-index:auto}
+}
