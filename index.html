@@ -29,6 +29,53 @@
 @media (max-width:980px){.rw-grid{grid-template-columns:repeat(2,1fr)}}
 @media (max-width:600px){.rw-grid{grid-template-columns:1fr;gap:18px}.rewards{margin-top:56px}}
 </style>
+<style id="record-to-beat-css">
+#record-to-beat .rb-stats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px;margin:32px 0 16px}
+#record-to-beat .rb-stat{padding:22px 18px;border-radius:16px;background:linear-gradient(165deg,rgba(46,124,246,.18),rgba(7,19,43,.9));border:1px solid rgba(255,204,0,.3);min-width:0}
+#record-to-beat .rb-stat b{display:block;font:400 clamp(32px,3.6vw,48px)/1.05 LG,sans-serif;color:var(--y)}
+#record-to-beat .rb-stat span{display:block;margin-top:8px;color:var(--mute);font:700 14px/1.3 Barlow,sans-serif}
+#record-to-beat .rb-partner{display:flex;justify-content:space-between;align-items:center;gap:24px;padding:18px 22px;border-radius:16px;background:rgba(255,255,255,.06);border:1px solid var(--line);color:var(--mute);line-height:1.5}
+#record-to-beat .rb-partner p{margin:0}
+#record-to-beat .rb-partner p:last-child{white-space:nowrap}
+#record-to-beat strong{color:#fff}
+#record-to-beat .rb-sub{margin:34px 0 14px;color:#fff;font:400 28px/1.1 LG,sans-serif;text-transform:uppercase}
+#record-to-beat .rb-table-wrap{overflow:hidden;border:1px solid var(--line);border-radius:16px}
+#record-to-beat .rb-table{width:100%;border-collapse:collapse;table-layout:fixed;background:rgba(7,19,43,.7)}
+#record-to-beat .rb-table th,#record-to-beat .rb-table td{padding:15px 16px;text-align:left;vertical-align:middle;border-bottom:1px solid var(--line);overflow-wrap:anywhere;line-height:1.35}
+#record-to-beat .rb-table tr:last-child>*{border-bottom:0}
+#record-to-beat .rb-table thead th{background:rgba(46,124,246,.2);color:#fff;font:800 16px/1.25 Barlow,sans-serif}
+#record-to-beat .rb-table tbody th{color:var(--mute);font:700 14px/1.3 Barlow,sans-serif}
+#record-to-beat .rb-table td{color:#fff;font:600 16px/1.35 Barlow,sans-serif}
+#record-to-beat .rb-table td:nth-child(3),#record-to-beat .rb-table td:nth-child(4){color:var(--y)}
+#record-to-beat .rb-table small{display:block;margin-top:4px;color:var(--mute);font-size:12px;font-weight:500}
+#record-to-beat .rb-sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap}
+#record-to-beat .rb-company{margin:14px 0 24px;color:var(--mute);font-size:16px}
+#record-to-beat .rb-goal{padding:24px 26px;border-radius:18px;background:linear-gradient(135deg,rgba(255,204,0,.16),rgba(46,124,246,.15));border:1px solid rgba(255,204,0,.45)}
+#record-to-beat .rb-goal>strong{display:block;color:var(--y);font:400 clamp(28px,3.4vw,40px)/1.05 LG,sans-serif;text-transform:uppercase;margin-bottom:10px}
+#record-to-beat .rb-goal p{margin:8px 0 0;color:#fff;line-height:1.5}
+#record-to-beat .rb-goal .rb-estimate{padding-top:14px;margin-top:16px;border-top:1px solid var(--line);color:var(--mute);font-size:15px}
+#record-to-beat .rb-estimate b{color:#fff}
+#record-to-beat .rb-sources{margin:16px 0 0;color:#a9bfdf;font:400 12px/1.65 Barlow,sans-serif;overflow-wrap:anywhere}
+#record-to-beat .rb-sources a{color:#c4d7f5;text-decoration:underline;text-underline-offset:2px}
+@media(max-width:760px){
+ #record-to-beat .rb-stats{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin-top:24px}
+ #record-to-beat .rb-stat{padding:16px 14px}
+ #record-to-beat .rb-partner{flex-direction:column;align-items:flex-start;gap:8px;padding:16px}
+ #record-to-beat .rb-goal{padding:20px 18px}
+}
+@media(max-width:640px){
+ #record-to-beat .rb-table-wrap{overflow:visible;border:0}
+ #record-to-beat .rb-table,#record-to-beat .rb-table tbody,#record-to-beat .rb-table tr,#record-to-beat .rb-table th,#record-to-beat .rb-table td{display:block;width:100%}
+ #record-to-beat .rb-table{background:none}
+ #record-to-beat .rb-table thead{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0,0,0,0)}
+ #record-to-beat .rb-table tbody tr{margin-bottom:10px;padding:6px 0;border:1px solid var(--line);border-radius:14px;background:rgba(7,19,43,.7)}
+ #record-to-beat .rb-table tbody th{padding:8px 14px;color:#fff;font-size:16px;font-weight:800}
+ #record-to-beat .rb-table td{display:flex;justify-content:space-between;align-items:baseline;flex-wrap:wrap;gap:4px 12px;padding:8px 14px;border-bottom:0;text-align:right;font-size:14px}
+ #record-to-beat .rb-table td:before{content:attr(data-label);color:var(--mute);text-align:left;font-weight:500;flex:0 0 43%}
+ #record-to-beat .rb-table td .rb-value{flex:1;min-width:0}
+ #record-to-beat .rb-stat b{font-size:32px}
+}
+</style>
 </head>
 <body>
 <header class="bar">
@@ -518,6 +565,48 @@
       <div class="rv" style="--d:2"><h3>LGS Arena Leagues</h3><p>Weekly local game store tournaments and 2v2 leagues turn digital Clash fans into real-world tabletop communities.</p></div>
       <div class="rv" style="--d:3"><h3>Collector Chase</h3><p>Evolution Foils, Star-Level Gold Borders, Full-Art Champions, and Secret Crown Rares keep collectors hunting every new seasonal set.</p></div>
     </div>
+  </div>
+</section>
+
+<section class="s" id="record-to-beat">
+  <div class="wrap">
+    <div class="k rv"><span class="marker">+</span>Record to beat</div>
+    <h2 class="rv" style="--d:1">The Cyberpunk TCG<br><span class="y">benchmark.</span></h2>
+    <div class="tape"></div>
+    <p class="lead rv" style="--d:2;margin-top:20px">Cyberpunk TCG, made by WeirdCo under license from CD PROJEKT RED, raised $28,353,088 from 50,773 backers on Kickstarter between Mar 17 and Apr 17, 2026. It is the most-funded game of any kind in Kickstarter history.</p>
+
+    <div class="rb-stats">
+      <div class="rb-stat rv"><b>$28.35M</b><span>Raised on Kickstarter</span></div>
+      <div class="rb-stat rv" style="--d:1"><b>50,773</b><span>Backers</span></div>
+      <div class="rb-stat rv" style="--d:2"><b>Minutes</b><span>To reach its $100K goal</span></div>
+      <div class="rb-stat rv" style="--d:3"><b>$8M+</b><span>In about 24 hours</span></div>
+    </div>
+
+    <div class="rb-partner rv">
+      <p><strong>Close work with the licensor.</strong> CD PROJEKT RED co-created art, handled approvals, and promoted the campaign on its own channels.</p>
+      <p><strong>Retail launch:</strong> Nov 6, 2026.</p>
+    </div>
+
+    <h3 class="rb-sub rv">Audience comparison</h3>
+    <div class="rb-table-wrap rv">
+      <table class="rb-table">
+        <thead><tr><th scope="col"><span class="rb-sr">Audience measure</span></th><th scope="col">Cyberpunk 2077</th><th scope="col">Clash of Clans</th><th scope="col">Clash Royale</th></tr></thead>
+        <tbody>
+          <tr><th scope="row">Sales or downloads</th><td data-label="Cyberpunk 2077"><span class="rb-value">40M copies sold</span></td><td data-label="Clash of Clans"><span class="rb-value">500M+ Google Play downloads</span></td><td data-label="Clash Royale"><span class="rb-value">500M+ Google Play downloads</span></td></tr>
+          <tr><th scope="row">Monthly active users</th><td data-label="Cyberpunk 2077"><span class="rb-value">Not reported</span></td><td data-label="Clash of Clans"><span class="rb-value">See Supercell total below</span></td><td data-label="Clash Royale"><span class="rb-value">About 65.6M<small>AppMagic estimate, Jun 2026</small></span></td></tr>
+          <tr><th scope="row">YouTube subscribers</th><td data-label="Cyberpunk 2077"><span class="rb-value">1.97M</span></td><td data-label="Clash of Clans"><span class="rb-value">21.9M</span></td><td data-label="Clash Royale"><span class="rb-value">11.9M</span></td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p class="rb-company rv"><strong>Supercell:</strong> 290M monthly active users across its games in 2025.</p>
+
+    <div class="rb-goal rv">
+      <strong>Our goal: break the record.</strong>
+      <p>Together, we can aim for a Clash of Cards campaign that raises more than $28,353,088 and becomes the new most-funded game on Kickstarter.</p>
+      <p class="rb-estimate"><b>Illustrative estimate, not a forecast:</b> at 5% of Cyberpunk's conversion rate, the combined Google Play downloads of both Clash games (at least 1 billion) would bring in about $35M, assuming the same average pledge as Cyberpunk TCG (about $558).</p>
+    </div>
+
+    <p class="rb-sources">Sources: <a href="https://www.kickstarter.com/projects/cyberpunktcg/the-official-cyberpunk-trading-card-game" target="_blank" rel="noopener">Cyberpunk TCG Kickstarter</a>; <a href="https://www.ign.com/articles/cyberpunk-tcg-kickstarter-record-25-million" target="_blank" rel="noopener">IGN</a>; <a href="https://www.polygon.com/cyberpunk-tcg-kickstarter-interview/" target="_blank" rel="noopener">Polygon</a>; <a href="https://www.cdprojekt.com/en/media/news/cyberpunk-trading-card-game-celebrates-official-release/" target="_blank" rel="noopener">CD PROJEKT RED</a>; <a href="https://www.videogameschronicle.com/news/cyberpunk-2077-has-sold-40-million-copies/" target="_blank" rel="noopener">VGC</a>; <a href="https://play.google.com/store/apps/details?id=com.supercell.clashofclans&amp;hl=en" target="_blank" rel="noopener">Google Play, Clash of Clans</a>; <a href="https://play.google.com/store/apps/details?id=com.supercell.clashroyale&amp;hl=en" target="_blank" rel="noopener">Google Play, Clash Royale</a>; <a href="https://www.blog.udonis.co/mobile-marketing/mobile-games/clash-royale-player-count" target="_blank" rel="noopener">AppMagic estimate via Udonis</a>; official YouTube channels for <a href="https://www.youtube.com/@CyberpunkGame" target="_blank" rel="noopener">Cyberpunk 2077</a>, <a href="https://www.youtube.com/@ClashOfClans" target="_blank" rel="noopener">Clash of Clans</a>, and <a href="https://www.youtube.com/@ClashRoyale" target="_blank" rel="noopener">Clash Royale</a>; <a href="https://supercell.com/en/news/the-best-games-havent-been-made-yet/" target="_blank" rel="noopener">Supercell 2025</a>. Paid copies and free downloads are different measures.</p>
   </div>
 </section>
 
