@@ -1,0 +1,725 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="robots" content="noindex, nofollow, noarchive">
+<meta name="googlebot" content="noindex, nofollow">
+<meta name="referrer" content="no-referrer">
+<meta name="theme-color" content="#07132B">
+<title>Clash of Cards | Tabletop TCG Proposal for Supercell</title>
+<script>document.documentElement.classList.add('js');try{if(!localStorage.getItem('coc_email'))document.documentElement.classList.add('coc-locked')}catch(e){document.documentElement.classList.add('coc-locked')}</script>
+<link rel="preload" href="assets/fonts/lg.ttf" as="font" type="font/ttf" crossorigin>
+<link rel="stylesheet" href="style.css">
+<style id="supercell-css">
+.brand{min-height:28px}
+.brand-strip{display:flex;align-items:center;justify-content:center;gap:48px;max-width:760px;margin:0 auto 28px;padding:8px 0 28px;border-bottom:1px solid var(--line)}
+.brand-strip-item{display:flex;align-items:center;justify-content:center;flex:0 1 280px;min-width:0;height:144px}
+.brand-strip img{object-fit:contain;margin:auto}
+.brand-strip .brand-strip-a{width:270px;height:auto;max-height:144px}
+.brand-strip .brand-strip-b{width:auto;height:124px;max-width:100%}
+.brand-strip-divider{width:1px;height:64px;background:var(--line);flex:none}
+@media(max-width:640px){
+ .brand{min-height:24px}
+ .brand-strip{gap:20px;margin-bottom:22px;padding:0 0 22px}
+ .brand-strip-item{flex:1 1 0;height:100px}
+ .brand-strip .brand-strip-a{width:100%;max-height:100px}
+ .brand-strip .brand-strip-b{height:88px;width:auto;max-width:100%}
+ .brand-strip-divider{height:48px}
+}
+</style>
+</head>
+<body>
+<header class="bar">
+  <div class="brand"><span>Co-Publishing Proposition</span></div>
+  <nav>
+    <a href="#opportunity">Opportunity</a>
+    <a href="#proposal">Proposal</a>
+    <a href="#cards">Cards</a>
+    <a href="#gameplay">Gameplay</a>
+    <a href="#products">Products</a>
+    <a href="#synergy">Physical + Digital</a>
+    <a href="#roadmap">Roadmap</a>
+    <a href="#track-record">Track Record</a>
+  </nav>
+  <span class="progress" id="progress"></span>
+</header>
+
+<section class="hero" id="top">
+  <div class="hero-bg-photo" aria-hidden="true"></div>
+  <div class="sky" aria-hidden="true"></div>
+  <svg class="aura" viewBox="0 0 1000 1000" aria-hidden="true">
+    <defs>
+      <linearGradient id="aurag" x1="0" y1="0" x2="1" y2="1">
+        <stop offset="0" stop-color="#FFCC00"/>
+        <stop offset=".5" stop-color="#2E7CF6"/>
+        <stop offset="1" stop-color="#D43CE8"/>
+      </linearGradient>
+      <radialGradient id="auraf">
+        <stop offset=".6" stop-color="#FFD23F" stop-opacity="0"/>
+        <stop offset="1" stop-color="#2E7CF6" stop-opacity=".38"/>
+      </radialGradient>
+    </defs>
+    <circle cx="500" cy="500" r="470" fill="url(#auraf)"/>
+    <circle class="ring" cx="500" cy="500" r="380"/>
+    <circle class="ring2" cx="500" cy="500" r="300"/>
+  </svg>
+
+  <div class="wrap">
+    <div class="hero-grid">
+      <div class="title">
+        <img class="hero-logo rv" src="assets/img/clash-of-cards-logo.png" alt="Clash of Cards logo" width="1221" height="668">
+        <div class="ttag rv" style="--d:1">The Clash Universe Tabletop TCG</div>
+        <h1 class="rv" style="--d:2">Bring <span class="y">Clash of Cards</span> to the table.</h1>
+        <div class="tag rv" style="--d:3">Built on a 3-Tower Arena foundation, innovating across the wider Clash world.</div>
+        <div class="meta rv" style="--d:4">
+          <span class="pill hot">Co-publishing proposition</span>
+          <span class="pill">Prepared for Supercell</span>
+          <span class="pill elx">3-Tower Arena TCG</span>
+        </div>
+        <a class="scrollcue rv" style="--d:5" href="#opportunity" aria-label="Scroll to the proposal"></a>
+      </div>
+
+      <div class="hfan" aria-label="Featured Clash of Cards sample cards">
+        <figure class="hc" style="--i:1;--x:-62%;--yy:5%;--rot:-12deg"><img src="assets/cards/archer_queen.webp" alt="Archer Queen Sample TCG card" width="750" height="1050"></figure>
+        <figure class="hc" style="--i:2;--x:62%;--yy:5%;--rot:12deg"><img src="assets/cards/hog_rider.webp" alt="Hog Rider Sample TCG card" width="750" height="1050"></figure>
+        <figure class="hc mid" style="--i:0;--x:0%;--yy:-4%;--rot:0deg"><img src="assets/cards/barbarian_king.webp" alt="Barbarian King Sample TCG card" width="750" height="1050" fetchpriority="high"></figure>
+      </div>
+    </div>
+  </div>
+
+  <div class="chase-track" aria-hidden="true">
+    <div class="chase-group">
+      <img class="chase-barb" src="assets/img/barbarian-chase.png" alt="" width="509" height="520">
+      <img class="chase-gobs" src="assets/img/goblins-run.png" alt="" width="520" height="260">
+    </div>
+  </div>
+
+  <div class="marquee" aria-hidden="true">
+    <div class="mtrack">
+      <img src="assets/art/king_art.webp" alt="" loading="lazy">
+      <img src="assets/art/queen_art.webp" alt="" loading="lazy">
+      <img src="assets/art/hog_art.webp" alt="" loading="lazy">
+      <img src="assets/art/pekka_art.webp" alt="" loading="lazy">
+      <img src="assets/art/inferno_art.webp" alt="" loading="lazy">
+      <img src="assets/img/starter_decks.webp" alt="" loading="lazy">
+      <img src="assets/img/booster_pack.webp" alt="" loading="lazy">
+      <img src="assets/img/booster_box.webp" alt="" loading="lazy">
+      <img src="assets/img/collector_tin.webp" alt="" loading="lazy">
+      <img src="assets/art/king_art.webp" alt="" loading="lazy">
+      <img src="assets/art/queen_art.webp" alt="" loading="lazy">
+      <img src="assets/art/hog_art.webp" alt="" loading="lazy">
+      <img src="assets/art/pekka_art.webp" alt="" loading="lazy">
+      <img src="assets/art/inferno_art.webp" alt="" loading="lazy">
+      <img src="assets/img/starter_decks.webp" alt="" loading="lazy">
+      <img src="assets/img/booster_pack.webp" alt="" loading="lazy">
+      <img src="assets/img/booster_box.webp" alt="" loading="lazy">
+      <img src="assets/img/collector_tin.webp" alt="" loading="lazy">
+    </div>
+  </div>
+  <div class="credit">Sample concept cards and product mockups, subject to Supercell license and brand approval</div>
+</section>
+
+<section class="s" id="opportunity">
+  <div class="wrap">
+    <div class="k rv"><span class="marker">!</span>The opportunity</div>
+    <h2 class="rv" style="--d:1">The Clash community is<br>already in the <span class="y">arena.</span></h2>
+    <div class="tape"></div>
+    <div class="stats">
+      <div class="stat rv" style="--c1:var(--y)"><div class="n" data-count="2" data-suf="B+">2B+</div><div class="l">Clash Downloads</div><p>global installs across the Clash universe.</p></div>
+      <div class="stat rv" style="--d:1;--c1:var(--g)"><div class="n" data-count="12" data-suf="+">12+</div><div class="l">Years of Daily Play</div><p>one of mobile gaming's most loyal global communities.</p></div>
+      <div class="stat rv" style="--d:2;--c1:var(--e)"><div class="n">SNAPPY</div><div class="l">Fast Matches</div><p>fast simultaneous play built for weekly local store leagues.</p></div>
+      <div class="stat rv" style="--d:3;--c1:var(--b)"><div class="n" data-count="3">3</div><div class="l">Crowns to Win</div><p>an iconic victory system Clash fans grasp in seconds.</p></div>
+    </div>
+    <p class="bigline rv">Clash fans already battle together every day. A physical TCG adds <span class="y">a flagship tabletop game for weekly local store play,</span> seasonal expansions across the Clash universe, and <span class="em">a Supercell ID bridge connecting back across Supercell's Clash titles.</span></p>
+  </div>
+</section>
+
+<section class="s alt" id="proposal">
+  <div class="wrap">
+    <div class="k rv"><span class="marker">1</span>The proposal</div>
+    <h2 class="rv" style="--d:1">A flagship TCG built for<br><span class="y">retail velocity.</span></h2>
+    <div class="tape"></div>
+    <p class="lead rv">A co-publishing proposition pairing TCG game design, organized play, and hobby retail leadership with tabletop publishing reach and an established Supercell partnership foundation.</p>
+    <div class="intro-grid">
+      <div>
+        <div class="pillar rv"><h3>One Clash Universe tabletop brand</h3><p>Clash of Cards anchors Set 1 in a Clash Royale-style 3-Tower Arena foundation while expanding across the wider Clash world, uniting iconic Champions, Troops, Spells, and Defenses in a standalone physical TCG.</p></div>
+        <div class="pillar rv" style="--d:1"><h3>50-card decks built for box velocity</h3><p>50-card decks paired with 4x copy limits and fast draw-to-hand-limit cycle cards keep games brisk while driving full playset demand, repeat booster purchases, and healthy local game store sell-through.</p></div>
+        <div class="pillar rv" style="--d:2"><h3>Collector chase &amp; weekly LGS play</h3><p>Premium chase tiers (Evolution Foils, Star-Level Gold Borders, Full-Art Champions, and Secret Crown Rares) paired with Supercell ID in-game currency pack codes (Gems and Gold) and weekly local store leagues.</p></div>
+      </div>
+      <div>
+        <div class="k" style="justify-content:center">5-Card Launch Showcase (SAMPLE)</div>
+        <div class="fan">
+          <figure class="tcard flip" style="--d:3"><div class="flip-in"><img class="face front" src="assets/cards/pekka.webp" alt="P.E.K.K.A. Sample TCG card" width="750" height="1050" loading="lazy" decoding="async"><div class="face back" aria-hidden="true"><b>Clash of Cards<small>TCG</small></b></div></div></figure>
+          <figure class="tcard flip" style="--d:1"><div class="flip-in"><img class="face front" src="assets/cards/archer_queen.webp" alt="Archer Queen Sample TCG card" width="750" height="1050" loading="lazy" decoding="async"><div class="face back" aria-hidden="true"><b>Clash of Cards<small>TCG</small></b></div></div></figure>
+          <figure class="tcard flip" style="--d:0"><div class="flip-in"><img class="face front" src="assets/cards/barbarian_king.webp" alt="Barbarian King Sample TCG card" width="750" height="1050" loading="lazy" decoding="async"><div class="face back" aria-hidden="true"><b>Clash of Cards<small>TCG</small></b></div></div></figure>
+          <figure class="tcard flip" style="--d:2"><div class="flip-in"><img class="face front" src="assets/cards/hog_rider.webp" alt="Hog Rider Sample TCG card" width="750" height="1050" loading="lazy" decoding="async"><div class="face back" aria-hidden="true"><b>Clash of Cards<small>TCG</small></b></div></div></figure>
+          <figure class="tcard flip" style="--d:4"><div class="flip-in"><img class="face front" src="assets/cards/inferno_tower.webp" alt="Inferno Tower Sample TCG card" width="750" height="1050" loading="lazy" decoding="async"><div class="face back" aria-hidden="true"><b>Clash of Cards<small>TCG</small></b></div></div></figure>
+        </div>
+        <p class="cap"><b>SAMPLE</b> concept cards. All stats, costs, and mechanics subject to playtesting and Supercell approval</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="s" id="cards">
+  <div class="wrap">
+    <div class="k rv"><span class="marker">2</span>Interactive card showcase</div>
+    <h2 class="rv" style="--d:1">Champions, Troops &amp; <span class="y">Defenses.</span></h2>
+    <div class="tape"></div>
+    <p class="lead rv">Iconic Clash Legends, Troops, and Buildings built around clean On Reveal and Ongoing keywords, plus a once-per-match Champion Ability costing Elixir. Hover to tilt in 3D or click any card below to inspect its full breakdown.</p>
+    <div class="tiers rv">
+      <span style="--t:var(--l)">Clash Legends (Champions)</span>
+      <span style="--t:var(--ep)">Core Troops</span>
+      <span style="--t:var(--fire)">Arena Defenses</span>
+      <span style="--t:var(--g)">On Reveal &amp; Ongoing</span>
+      <span style="--t:var(--b)">Champion Abilities</span>
+    </div>
+
+    <div class="rar">
+      <figure class="rv active" data-card="king" style="--d:0;--t:var(--l)">
+        <div class="card"><img src="assets/cards/barbarian_king.webp" alt="Barbarian King Sample card" width="750" height="1050" loading="lazy"></div>
+        <figcaption><b>Barbarian King</b><i>Champion &middot; Iron Fist</i></figcaption>
+      </figure>
+      <figure class="rv" data-card="queen" style="--d:1;--t:var(--g)">
+        <div class="card"><img src="assets/cards/archer_queen.webp" alt="Archer Queen Sample card" width="750" height="1050" loading="lazy"></div>
+        <figcaption><b>Archer Queen</b><i>Champion &middot; Royal Cloak</i></figcaption>
+      </figure>
+      <figure class="rv" data-card="hog" style="--d:2;--t:var(--b)">
+        <div class="card"><img src="assets/cards/hog_rider.webp" alt="Hog Rider Sample card" width="750" height="1050" loading="lazy"></div>
+        <figcaption><b>Hog Rider</b><i>Troop &middot; On Reveal</i></figcaption>
+      </figure>
+      <figure class="rv" data-card="pekka" style="--d:3;--t:var(--ep)">
+        <div class="card"><img src="assets/cards/pekka.webp" alt="P.E.K.K.A. Sample card" width="750" height="1050" loading="lazy"></div>
+        <figcaption><b>P.E.K.K.A.</b><i>Troop &middot; Ongoing</i></figcaption>
+      </figure>
+      <figure class="rv" data-card="inferno" style="--d:4;--t:var(--fire)">
+        <div class="card"><img src="assets/cards/inferno_tower.webp" alt="Inferno Tower Sample card" width="750" height="1050" loading="lazy"></div>
+        <figcaption><b>Inferno Tower</b><i>Defense &middot; Ongoing</i></figcaption>
+      </figure>
+    </div>
+
+    <div class="card-inspector rv" id="card-inspector">
+      <div>
+        <div class="ci-head">
+          <span class="ci-badge" id="ci-rarity">Legendary &middot; CLH 001</span>
+          <span class="ci-badge" id="ci-role">Clash Champion &middot; Arena Leader</span>
+        </div>
+        <h3 id="ci-name" style="font-size:clamp(26px,3vw,36px);color:var(--y)">Barbarian King</h3>
+        <div class="ci-stats">
+          <div class="ci-stat"><b>Cost:</b> <span id="ci-cost">4 Elixir</span></div>
+          <div class="ci-stat"><b>Health:</b> <span id="ci-hp">10 HP</span></div>
+          <div class="ci-stat"><b>Attack:</b> <span id="ci-dmg">4 DMG</span></div>
+        </div>
+      </div>
+      <div class="ci-abilities">
+        <div class="ci-box">
+          <small id="ci-trig-t">On Reveal: Royal Rally</small>
+          <p id="ci-trig-p">When revealed in a lane, your other melee troops here gain +1 DMG this turn.</p>
+        </div>
+        <div class="ci-box ult">
+          <small id="ci-ult-t">Champion Ability (2 Elixir &middot; Once Per Match): Iron Fist</small>
+          <p id="ci-ult-p">Summon 2 Barbarians into this lane, heal 3 HP, and gain +2 DMG this turn.</p>
+        </div>
+      </div>
+    </div>
+    <p class="cap"><b>SAMPLE</b> concept cards rendered in vibrant 3D Clash style. Click any card above to switch breakdown</p>
+  </div>
+</section>
+
+<section class="s alt" id="gameplay">
+  <div class="wrap">
+    <div class="k rv"><span class="marker">3</span>Gameplay deep dive</div>
+    <h2 class="rv" style="--d:1">Conquer the <span class="y">arena.</span></h2>
+    <div class="tape"></div>
+    <p class="lead rv">Fast, snappy matches built for quick rematches. Secret face-down deployment across 3 contested Arena lanes, simultaneous reveals resolved with a Priority / Crown Leader token, a physical purple Elixir Bar, and face-down prediction Spells. Click any step below to watch the Arena come alive.</p>
+
+    <div class="loop" id="loop">
+      <div class="arena-board rv">
+        <div class="ab-top">
+          <span class="ab-title">3-Tower Clash Arena</span>
+          <div class="ab-hud">
+            <span class="ab-turn" id="ab-turn">TURN 1 &middot; 1X ELIXIR</span>
+            <div class="ab-crowns" aria-label="3-Crown Victory Meter">
+              <span class="ab-crown" title="Crown 1: Princess Tower">&#9813;</span>
+              <span class="ab-crown" title="Crown 2: Second Princess Tower">&#9813;</span>
+              <span class="ab-crown" title="Crown 3: King Tower Instant 3-Crown">&#9813;</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="arena-lanes">
+          <div class="lane active" id="lane-left">
+            <span class="lane-tag">Left Bridge</span>
+            <div class="lane-tower">Princess Tower</div>
+            <div class="lane-hp">10 HP &middot; 1 Crown</div>
+            <div class="lane-mod">
+              <b>Spell Valley</b>
+              <small>Turn 1 Flip: Spells cost 1 less Elixir here.</small>
+            </div>
+            <div class="lane-status">Revealed: Spell Valley</div>
+          </div>
+
+          <div class="lane king" id="lane-center">
+            <span class="lane-tag">Center Arena</span>
+            <div class="lane-tower">King Tower</div>
+            <div class="lane-hp">18 HP &middot; Instant 3-Crown</div>
+            <div class="lane-mod">
+              <b>Royal Arena</b>
+              <small>Turn 2 Flip: Clash Champions here gain +1 DMG.</small>
+            </div>
+            <div class="lane-status">Opens when a Princess falls</div>
+          </div>
+
+          <div class="lane" id="lane-right">
+            <span class="lane-tag">Right Bridge</span>
+            <div class="lane-tower">Princess Tower</div>
+            <div class="lane-hp">10 HP &middot; 1 Crown</div>
+            <div class="lane-mod">
+              <b>P.E.K.K.A. Playhouse</b>
+              <small>Turn 3 Flip: 5+ Cost Troops gain +2 HP.</small>
+            </div>
+            <div class="lane-status">Flips on Turn 3</div>
+          </div>
+        </div>
+
+        <div class="ab-zones">
+          <div class="ab-zone hero-z">
+            <small>Clash Legend Zone &middot; Priority Token</small>
+            <strong id="ab-hero-txt">Barbarian King &middot; Ready &middot; Crown Leader: You</strong>
+          </div>
+          <div class="ab-zone elx-z">
+            <small>Physical Purple Elixir Bar / Dial</small>
+            <strong id="ab-elx-txt">1 / 10 Elixir (Auto-Ramp)</strong>
+            <div class="elx-bar" aria-hidden="true">
+              <span class="elx-pip on"></span><span class="elx-pip"></span><span class="elx-pip"></span><span class="elx-pip"></span><span class="elx-pip"></span><span class="elx-pip"></span><span class="elx-pip"></span><span class="elx-pip"></span><span class="elx-pip"></span><span class="elx-pip"></span>
+            </div>
+          </div>
+        </div>
+
+        <div class="ab-wager-row">
+          <button type="button" class="wager-btn" id="wager-btn">Trigger Royal Wager (2x)</button>
+          <span class="wager-stakes" id="wager-stakes">Match Stakes: <b>Standard 1x Crowns</b> (Raise stakes once per match)</span>
+        </div>
+        <div class="ab-caption" id="ab-cap">Step 01 (Elixir Bar &amp; Draw): Advance your 10-Elixir physical purple Elixir Bar automatically each turn (ramping up to 10 with late-game Double Elixir) and draw up to hand limit.</div>
+      </div>
+
+      <div>
+        <h3 class="rv" style="font-size:clamp(24px,2.8vw,34px)">4-Step Simultaneous Turn Flow</h3>
+        <div class="steps" style="margin-top:16px">
+          <button type="button" class="step on" data-phase="0"><b>01</b><h3>Elixir Bar &amp; Draw</h3><p>Automatic turn-by-turn Elixir ramp up to 10 (building into late-game Double Elixir) tracked on a physical purple 10-Elixir Bar on the playmat, cutting 10 non-decision cards from setup. Draw back up to hand limit from your 50-card deck.</p></button>
+          <button type="button" class="step" data-phase="1"><b>02</b><h3>Secret Face-Down Deploy</h3><p>Both players secretly commit Troops, Buildings, Clash Champions, and prediction Spells face-down across Left Bridge, Center Arena, and Right Bridge at the same time.</p></button>
+          <button type="button" class="step" data-phase="2"><b>03</b><h3>Simultaneous Reveal &amp; Spells</h3><p>Reveal all lanes together using the Priority / Crown Leader token to order On Reveal triggers. Face-down Zap, Fireball, Freeze, Rage, and The Log turn spell timing into pure prediction and bluffing.</p></button>
+          <button type="button" class="step" data-phase="3"><b>04</b><h3>Tower Damage &amp; Crowns</h3><p>Winning a lane each turn damages that lane's Tower. Knocking down a Princess Tower scores 1 Crown and opens the King Tower. Destroy the King Tower for an instant 3-Crown win, or claim victory by holding the Crown lead (with Sudden Death next-Tower-wins on a tie).</p></button>
+          <button type="button" class="step wide" data-phase="4"><b>2X</b><h3>Double Elixir &amp; Royal Wager (Late Game + Sudden Death)</h3><p>Elixir doubles in the late-game phase for explosive Champion Abilities and heavy troop pushes. Once per match, trigger a Royal Wager to double League Crowns on the line: opponent must Accept or Retreat.</p></button>
+        </div>
+
+        <div class="winbar">
+          Unified 3-Crown Win Loop: Winning a lane each turn damages that lane's Tower. Knocking down a Princess Tower scores 1 Crown and opens the King Tower. Destroying the King Tower is an instant 3-Crown win; otherwise the Crown leader wins (with Sudden Death next-Tower-wins on a tie).
+          <div class="star-badges">
+            <span>&#9813; Princess Tower: 1 Crown (Opens King)</span>
+            <span>&#9813; King Tower: Instant 3-Crown Win</span>
+            <span>&#9813; Crown Lead / Sudden Death</span>
+            <span>&#9733; Royal Wager: 2x League Stakes</span>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="more">
+      <div class="rv"><h3 class="y">Purple Elixir Bar &amp; 50-Card Velocity</h3><p>Automatic turn-by-turn Elixir ramping up to 10 (building into late-game Double Elixir) on a physical purple 10-Elixir Bar cuts 10 non-decision cards from setup, while 50-card decks (4x copy limits) with fast draw-to-hand-limit cycle cards keep every match snappy and drive playset demand.</p></div>
+      <div class="rv" style="--d:1"><h3 class="y">Face-Down Prediction Spells</h3><p>No interrupts slowing down simultaneous play. Playing Zap, Fireball, Freeze, Rage, and The Log face-down into a lane turns spell timing into pure prediction, baiting, and bluffing.</p></div>
+      <div class="rv" style="--d:2"><h3 class="y">Sharp Keywords &amp; Champion Abilities</h3><p>Built on three clear keywords: On Reveal (Hog Rider, Spells, Mega Knight), Ongoing (Inferno Tower ramping, Elixir Collector, defensive buildings), and a once-per-match Champion Ability costing Elixir.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="s" id="products">
+  <div class="wrap">
+    <div class="k rv"><span class="marker">4</span>Wave 1 product lineup</div>
+    <h2 class="rv" style="--d:1">Priced for the <span class="y">TCG mid-market.</span></h2>
+    <div class="tape"></div>
+    <p class="lead rv">Four clean Wave 1 SKUs built for mass retail and local game store velocity, pairing 50-card decks (4x copy limits) with dedicated collector chase tiers across every box.</p>
+
+    <div class="tiers rv" aria-label="Collector Chase Tiers">
+      <span style="--t:var(--e)">Evolution Foils</span>
+      <span style="--t:var(--y)">Star-Level Gold Borders</span>
+      <span style="--t:var(--b)">Full-Art Champions</span>
+      <span style="--t:var(--fire)">Secret Crown Rares</span>
+    </div>
+
+    <div class="sku-grid">
+      <article class="sku-card rv">
+        <div class="sku-media">
+          <img src="assets/img/starter_decks.webp" alt="Clash of Cards Starter Arena Decks: Barbarian King and Archer Queen Sample packaging" width="1152" height="864" loading="lazy">
+        </div>
+        <div class="sku-body">
+          <div class="sku-top"><small>50-Card Ready-to-Play Decks</small><span class="sku-price">$14.99</span></div>
+          <h3>Starter Arena Decks</h3>
+          <p>Barbarian King (Melee Rush) and Archer Queen (Ranged Control) 50-card decks, each complete with a foil Champion card, rulesheet, 3-Tower Arena playmat with printed Elixir Bar, Priority token, and Crown counters.</p>
+        </div>
+      </article>
+
+      <article class="sku-card rv" style="--d:1">
+        <div class="sku-media">
+          <img src="assets/img/booster_pack.webp" alt="Clash of Cards 12-Card Booster Pack Sample packaging" width="864" height="1152" loading="lazy">
+        </div>
+        <div class="sku-body">
+          <div class="sku-top"><small>12 Game Cards &middot; Chase Foils Inside</small><span class="sku-price">$4.99</span></div>
+          <h3>12-Card Booster Pack</h3>
+          <p>Full-art metallic foil packs fueling 4x playset demand and collector chases across Evolution Foils, Star-Level Gold Borders, Full-Art Champions, and Secret Crown Rares, plus a Supercell ID reward insert redeemable for in-game Gems and Gold.</p>
+        </div>
+      </article>
+
+      <article class="sku-card rv" style="--d:2">
+        <div class="sku-media">
+          <img src="assets/img/booster_box.webp" alt="Clash of Cards 24-Pack Booster Display Box Sample packaging" width="1152" height="864" loading="lazy">
+        </div>
+        <div class="sku-body">
+          <div class="sku-top"><small>24 Full-Art Packs &middot; Retail Display</small><span class="sku-price">$119.76</span></div>
+          <h3>24-Pack Booster Display Box</h3>
+          <p>Countertop retail display engineered for local game store draft pods, release weekend sealed tournaments, playset box breaks, and chase-tier hunting.</p>
+        </div>
+      </article>
+
+      <article class="sku-card rv" style="--d:3">
+        <div class="sku-media">
+          <img src="assets/img/collector_tin.webp" alt="Clash of Cards Royal Chest Collector Tin Sample packaging" width="1152" height="864" loading="lazy">
+        </div>
+        <div class="sku-body">
+          <div class="sku-top"><small>Collector Edition &middot; 4 Packs + Promo</small><span class="sku-price">$29.99</span></div>
+          <h3>Royal Chest Collector Tin</h3>
+          <p>Embossed royal blue and gold Legendary Chest storage tin holding 4 booster packs, a metallic 3-Crown Victory coin, and an alternate-art Full-Art Champion foil promo.</p>
+        </div>
+      </article>
+    </div>
+
+    <div class="prodrow rv" aria-label="Complete Wave 1 Product Strip">
+      <img src="assets/img/starter_decks.webp" alt="Starter Arena Decks Sample" width="1152" height="864" loading="lazy">
+      <img src="assets/img/booster_pack.webp" alt="12-Card Booster Pack Sample" width="864" height="1152" loading="lazy">
+      <img src="assets/img/booster_box.webp" alt="24-Pack Booster Box Sample" width="1152" height="864" loading="lazy">
+      <img src="assets/img/collector_tin.webp" alt="Royal Chest Collector Tin Sample" width="1152" height="864" loading="lazy">
+    </div>
+    <p class="cap"><b>SAMPLE</b> concept products at true retail proportions, subject to license. Proposed MSRPs are illustrative</p>
+  </div>
+</section>
+
+<section class="s alt" id="synergy">
+  <div class="wrap">
+    <div class="k rv"><span class="marker">5</span>Physical + digital synergy</div>
+    <h2 class="rv" style="--d:1">Connect across the <span class="y">Clash universe.</span></h2>
+    <div class="tape"></div>
+    <p class="lead rv">Crack the pack. Scan with Supercell ID. Redeemable Clash in-game currency (Gems and Gold) connecting physical tabletop packs directly to mobile play.</p>
+
+    <div class="unlock-grid">
+      <div class="insert rv">
+        <div class="k" style="color:var(--y)">Physical reward insert</div>
+        <h3>Arena Reward Drop</h3>
+        <div class="ib"><img src="assets/art/hero_bg.webp" alt="Clash of Cards Arena Reward Drop Sample insert" width="1200" height="520" loading="lazy" style="width:100%;height:auto"></div>
+        <div class="qr">
+          <div class="qrbox" aria-hidden="true"><i></i><i></i><i></i><i style="background:none"></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i style="background:none"></i><i style="background:none"></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i style="background:none"></i><i style="background:none"></i><i style="background:none"></i><i></i><i></i><i style="background:none"></i><i style="background:none"></i><i style="background:none"></i><i></i><i></i><i style="background:none"></i><i style="background:none"></i><i style="background:none"></i><i></i><i></i><i></i><i></i><i style="background:none"></i><i></i><i></i><i style="background:none"></i><i style="background:none"></i><i></i><i></i><i></i><i style="background:none"></i><i style="background:none"></i><i style="background:none"></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i style="background:none"></i><i style="background:none"></i><i style="background:none"></i></div>
+          <div><b>Scan + redeem</b><br><span style="color:var(--mute);font-size:14px">Link your Supercell ID. Redeem in-game Gems and Gold across Supercell's Clash titles.</span></div>
+        </div>
+        <div class="code">CLH-0000 &middot; Sample only, no reward</div>
+        <p style="color:var(--mute);font-size:14.5px;margin:14px 0 0">A sealed insert carries a single-use code or QR connecting physical Booster Packs, Starter Arena Decks, and Royal Chest Collector Tins to redeemable Clash Gems and Gold.</p>
+      </div>
+
+      <div>
+        <div class="k">Supercell ID In-Game Currency Rewards (Gems &amp; Gold)</div>
+        <div class="unl">
+          <figure class="rv"><b>Booster Pack Gems</b><span>Every sealed 12-card Booster Pack includes a Supercell ID code redeemable for in-game Clash Gems.</span></figure>
+          <figure class="rv" style="--d:1"><b>Starter Deck Gold</b><span>Starter Arena Decks include a bonus Clash Gold drop so tabletop players earn instant mobile value.</span></figure>
+          <figure class="rv" style="--d:2"><b>Collector Tin Vault</b><span>Royal Chest Collector Tins carry a higher-tier bundle of Gems and Gold scaled to the collector SKU.</span></figure>
+          <figure class="rv" style="--d:3"><b>Cross-Title Currency</b><span>Single-use Supercell ID codes redeem across Clash Royale and Clash of Clans to drive recurring mobile play.</span></figure>
+        </div>
+        <div class="flow">
+          <div class="rv"><b>01 Open</b><p>Find the reward insert.</p></div>
+          <div class="rv" style="--d:1"><b>02 Scan</b><p>QR or manual code.</p></div>
+          <div class="rv" style="--d:2"><b>03 Link</b><p>Sign in with Supercell ID.</p></div>
+          <div class="rv" style="--d:3"><b>04 Redeem</b><p>Claim Gems &amp; Gold.</p></div>
+        </div>
+      </div>
+    </div>
+
+    <h3 class="rv" style="margin-top:72px;font:400 clamp(28px,3.8vw,48px)/1 LG,sans-serif">A two-way <span class="y">Clash flywheel.</span></h3>
+    <div class="wheel">
+      <div class="rv"><h3>Physical Packs</h3><p>Boosters, Starter Arena Decks, and Royal Chest Collector Tins drive fresh engagement back across Supercell's Clash titles.</p></div>
+      <div class="rv" style="--d:1"><h3>Supercell ID Bridge</h3><p>In-game news tabs and seasonal Arena events introduce millions of Clash players to the physical TCG with redeemable Gems and Gold cross-rewards.</p></div>
+      <div class="rv" style="--d:2"><h3>LGS Arena Leagues</h3><p>Weekly local game store tournaments and 2v2 leagues turn digital Clash fans into real-world tabletop communities.</p></div>
+      <div class="rv" style="--d:3"><h3>Collector Chase</h3><p>Evolution Foils, Star-Level Gold Borders, Full-Art Champions, and Secret Crown Rares keep collectors hunting every new seasonal set.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="s" id="roadmap">
+  <div class="wrap">
+    <div class="k rv"><span class="marker">6</span>Expansion roadmap (proposed)</div>
+    <h2 class="rv" style="--d:1">A new set<br><span class="y">every season.</span></h2>
+    <div class="tape"></div>
+    <div class="road">
+      <div style="--t:var(--y)"><small>SET 1 &middot; LAUNCH</small><h3>Royal Arena (Core)</h3><p>Core set anchoring the 3-Tower Arena foundation, simultaneous face-down deployment, physical purple Elixir Bar, On Reveal and Ongoing keywords, and iconic Clash Champions.</p></div>
+      <div style="--t:var(--e)"><small>SET 2 &middot; SEASON 2</small><h3>Evolutions Unleashed</h3><p>Introduces card Evolutions with cycle-triggered powered-up forms, Evolution Foil chase variants, and fresh face-down spell prediction combos.</p></div>
+      <div style="--t:var(--b)"><small>SET 3 &middot; SEASON 3</small><h3>Dark Elixir &amp; Walls</h3><p>Expands across the wider Clash universe by introducing Dark Elixir, defensive Walls, and Siege Machines as deliberate new set mechanics.</p></div>
+      <div style="--t:var(--g)"><small>SET 4 &middot; SEASON 4</small><h3>Clan Wars / 2v2 Leagues</h3><p>Dedicated multiplayer 2v2 Arena formats, cooperative Clan War local store kits, and seasonal regional championship circuits.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="s alt" id="track-record">
+  <div class="wrap">
+    <div class="k rv"><span class="marker">7</span>Track record &amp; team</div>
+    <h2 class="rv" style="--d:1;margin-bottom:30px">Built from design <span class="y">to shelf.</span></h2>
+    <div class="track-grid">
+      <div class="track ceo rv">
+        <div class="track-head">
+          <div class="badge ceo">CEO</div>
+          <div>
+            <h3>Garett Kiley</h3>
+            <div class="role-sub">Chief Executive Officer</div>
+          </div>
+        </div>
+        <ul class="tr-list">
+          <li><b>Co-Founder &amp; Studio Leadership.</b> Co-founder and Chief Executive Officer, leading corporate strategy, licensing partnerships, and studio execution.</li>
+          <li><b>Rising Empire Studios &amp; Alpha Clash.</b> Partner at Rising Empire Studios, supporting the launch, publishing, and expansion of the Alpha Clash TCG across hobby retail and player communities.</li>
+          <li><b>Licensing &amp; Commercial Partnerships.</b> Directs licensor relations, commercial deal structure, and partner execution across our licensed TCG slate.</li>
+          <li><b>Turnkey Partner Alignment.</b> Unites commercial leadership with Alexander Alexopoulos's global retail and organized play operations and Ridge Kiley's creative game design for Supercell.</li>
+        </ul>
+      </div>
+
+      <div class="track coo rv" style="--d:1">
+        <div class="track-head">
+          <div class="badge coo">COO</div>
+          <div>
+            <h3>Alexander Alexopoulos</h3>
+            <div class="role-sub">Chief Operating Officer</div>
+          </div>
+        </div>
+        <ul class="tr-list">
+          <li><b>Jasco Games &amp; UVS Games.</b> Served as Chief Operating Officer of Jasco Games and then Vice President of UVS Games after Jasco became UVS.</li>
+          <li><b>My Hero Academia TCG.</b> Masterminded and created the My Hero Academia TCG at Jasco Games, where Jasco became the first American company to draw original art based on the Studio Bones anime.</li>
+          <li><b>Bandai TCG Programs.</b> Led Bandai TCG programs across both Canada and the US (organized play, convention and judge programs, plus Canadian distribution for One Piece, Digimon, and Dragon Ball Super, 2022 onward).</li>
+          <li><b>Disney Lorcana.</b> Helped create Disney Lorcana's organized play (2024).</li>
+          <li><b>Carta Magica &amp; Learn2Spiel.</b> CEO of Carta Magica and Learn2Spiel, operating brick-and-mortar TCG game stores and organized play communities where players build decks and compete every week.</li>
+        </ul>
+      </div>
+
+      <div class="track cco rv" style="--d:2">
+        <div class="track-head">
+          <div class="badge cco">CCO</div>
+          <div>
+            <h3>Ridge Kiley</h3>
+            <div class="role-sub">Chief Creative Officer</div>
+          </div>
+        </div>
+        <ul class="tr-list">
+          <li><b>Creator of Alpha Clash.</b> Creator of Alpha Clash, an original hero-based TCG, and CEO of Rising Empire Studios.</li>
+          <li><b>Game Design &amp; Set Architecture.</b> Leads core TCG engine design, set mechanics, rarity curves, and collector chase architecture across our original and licensed TCG projects.</li>
+          <li><b>Global Retail &amp; Distribution Track Record.</b> Proven track record taking an original TCG from creative concept through global hobby distribution, retail store shelves, and active player communities.</li>
+          <li><b>Complete Design-to-Shelf Leadership.</b> Paired with Garett's commercial leadership and Alex's retail and organized play operations, Supercell gets a single partner from game design to weekly LGS play.</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="copub-banner rv" style="--d:3">
+      <div class="copub-tag">Co-Publishing Proposition</div>
+      <div>
+        <h3>Co-Publishing Partnership</h3>
+        <p>Structured as a joint co-publishing proposition uniting TCG engine design, hobby distribution, and weekly local game store organized play with tabletop publishing reach and established Supercell partnership foundation.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="contact" id="contact">
+  <div class="wrap">
+    <div class="k rv" style="justify-content:center">Next step</div>
+    <h2 class="rv" style="--d:1">See you in the <span class="y">Arena.</span></h2>
+    <p class="copub-note rv" style="--d:1">Co-publishing proposition</p>
+    <div class="who rv" style="--d:2">
+      <div>
+        <b>Alexander Alexopoulos</b>
+        <i>Chief Operating Officer</i>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="brand-strip">
+    <div class="brand-strip-item"><img class="brand-strip-a" src="assets/img/brand-a.png" alt="" width="2101" height="513"></div>
+    <span class="brand-strip-divider" aria-hidden="true"></span>
+    <div class="brand-strip-item"><img class="brand-strip-b" src="assets/img/brand-b.png" alt="" width="780" height="499"></div>
+  </div>
+  <b>Concept proposal (co-publishing proposition)</b>
+  Concept products and cards marked SAMPLE, subject to license and brand approval. Clash, Supercell, Supercell ID, and related logos, characters, and marks are trademarks of Supercell Oy and belong to their respective owner. All gameplay mechanics, card stats, MSRPs, and digital reward concepts are illustrative and subject to playtesting and Supercell approval. Disney Lorcana, Alpha Clash, My Hero Academia, and other referenced marks belong to their respective owners.<br>&copy; 2026
+</footer>
+
+<style id="coc-gate-css">
+.coc-locked body,.coc-locked{overflow:hidden!important}
+html.coc-locked body>section,html.coc-locked body>footer,html.coc-locked body>header{filter:blur(9px);transition:filter .35s ease}
+#coc-gate{position:fixed;inset:0;z-index:2147483000;display:flex;align-items:center;justify-content:center;padding:18px;background:rgba(7,19,43,.66);backdrop-filter:blur(3px);-webkit-backdrop-filter:blur(3px)}
+#coc-gate[hidden]{display:none}
+#coc-gate .coc-card{position:relative;width:100%;max-width:440px;background:linear-gradient(160deg,#12336E 0%,#0D224D 55%,#1B3F86 100%);color:#fff;border-radius:18px;padding:30px 32px 26px;box-shadow:0 30px 80px rgba(0,0,0,.55),0 0 0 3px #FFCC00;overflow:hidden;font-family:Barlow,system-ui,sans-serif}
+#coc-gate .coc-card:before{content:"";position:absolute;left:0;right:0;top:0;height:7px;background:linear-gradient(90deg,#2E7CF6,#58B4FF,#FFCC00,#D43CE8,#D93829)}
+#coc-gate .coc-logo{display:block;height:84px;width:auto;margin:4px auto 10px}
+#coc-gate .coc-eyebrow{margin:0;text-align:center;font:800 11px Barlow,sans-serif;letter-spacing:.22em;text-transform:uppercase;color:#58B4FF}
+#coc-gate h2.coc-title{display:block;margin:6px 0 4px;text-align:center;font:400 32px/1 LG,Anton,Impact,sans-serif;letter-spacing:.02em;color:#fff;text-transform:uppercase;text-shadow:none}
+#coc-gate h2.coc-title i{display:block;font:800 13px Barlow,sans-serif;font-style:normal;color:#FFCC00;letter-spacing:.14em;margin-top:10px}
+#coc-gate .coc-sub{margin:8px 0 18px;text-align:center;font:400 14px/1.45 Barlow,sans-serif;color:#C4D7F5}
+#coc-gate label.coc-field{display:block;margin:0 0 12px}
+#coc-gate label.coc-field span{display:block;margin:0 0 6px;font:800 11px Barlow,sans-serif;letter-spacing:.16em;text-transform:uppercase;color:#58B4FF}
+#coc-gate input[type=email]{width:100%;box-sizing:border-box;padding:12px 14px;border-radius:10px;border:2px solid #58B4FF;background:#fff;color:#07132B;font:600 16px Barlow,sans-serif;outline:none}
+#coc-gate input[type=email]:focus{border-color:#FFCC00;box-shadow:0 0 0 3px rgba(255,204,0,.35)}
+#coc-gate label.coc-consent{display:flex;gap:10px;align-items:flex-start;margin:0 0 14px;font:400 12.5px/1.45 Barlow,sans-serif;color:#C4D7F5;cursor:pointer}
+#coc-gate label.coc-consent input{margin:2px 0 0;width:17px;height:17px;accent-color:#FFCC00;flex:none}
+#coc-gate .coc-err{min-height:18px;margin:0 0 10px;font:600 13px Barlow,sans-serif;color:#FFB3B3}
+#coc-gate button.coc-btn{width:100%;padding:13px 16px;border:0;border-radius:10px;background:#FFCC00;color:#07132B;font:400 18px LG,sans-serif;letter-spacing:.08em;text-transform:uppercase;cursor:pointer;box-shadow:0 5px 0 #D98C00}
+#coc-gate button.coc-btn:hover{filter:brightness(1.05)}
+#coc-gate .coc-foot{margin:14px 0 0;text-align:center;font:800 10.5px Barlow,sans-serif;letter-spacing:.14em;text-transform:uppercase;color:#9FB6DC}
+@media (max-width:480px){#coc-gate .coc-card{padding:26px 20px 22px}#coc-gate h2.coc-title{font-size:27px}#coc-gate .coc-logo{height:70px}}
+</style>
+<div id="coc-gate" role="dialog" aria-modal="true" aria-labelledby="coc-gate-title" hidden>
+  <div class="coc-card">
+    <img class="coc-logo" src="assets/img/clash-of-cards-logo.png" alt="Clash of Cards">
+    <p class="coc-eyebrow">Private proposal</p>
+    <h2 class="coc-title" id="coc-gate-title">Clash of Cards<i>Trading Card Game Proposal</i></h2>
+    <p class="coc-sub">Enter your email to read the proposal.</p>
+    <form id="coc-gate-form" novalidate>
+      <label class="coc-field"><span>Email address</span><input type="email" name="email" inputmode="email" autocomplete="email" maxlength="254" required></label>
+      <label class="coc-consent"><input type="checkbox" name="consent" required><span>I agree that my email address and reading activity on this proposal may be recorded, so we can follow up.</span></label>
+      <p class="coc-err" role="alert" aria-live="polite"></p>
+      <button class="coc-btn" type="submit">Agree and enter</button>
+    </form>
+    <p class="coc-foot">Confidential</p>
+  </div>
+</div>
+<script id="coc-track-js">
+(function(){
+  /* Email entry gate + invisible visit tracking: entered email and time, open time, active time on page, link tag (?r=), device. */
+  try{
+  var TOPIC='coc-82ae705176236c303857f5fa0b52d803', PK='MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAp7CqXQgK0KzijUB+VbOg4s+s/MGjIx6NypL5oNx+0JWY7E+vc/ep9T/C8FcP3qrDNghBI95AEsP8PptbMHTW9B3fJK5U5EyKrPPq707zL6SOt5/MfzxGldFolVGRgPUUVlUnRG7t0GK70rGD+vI1cpqw2pkb6r0/2l5h56hgD8AxIcWaT0lRLzligBTWUY1INRwOBSnk90TlV1G2WlB6ksByzzcX0VIo/FjumkuB6qvUNK+J8kMjRi0ywMKN43nsYv2b3qgGD/gRNTcUFnYA4EJnMHf6P/p1tT7aAEPsjD3jZEyd+qOxxJOmkc7xIiGaEpkHP9d1fOnZAzgNyd6BrwIDAQAB';
+  var ENDPOINT='https://ntfy.adminforge.de/'+TOPIC, HEARTBEAT_MS=30000;
+  var KEY_EMAIL='coc_email', KEY_EMAIL_AT='coc_email_at', KEY_BROWSER='coc_browser';
+  var root=document.documentElement, gate=document.getElementById('coc-gate');
+  function ls(k,v){try{if(v===undefined)return localStorage.getItem(k);localStorage.setItem(k,v);}catch(e){return null;}}
+  function uuid(){try{return crypto.randomUUID();}catch(e){return 'v'+Date.now().toString(36)+Math.random().toString(36).slice(2,10);}}
+  function b64(buf){var s='',b=new Uint8Array(buf);for(var i=0;i<b.length;i++)s+=String.fromCharCode(b[i]);return btoa(s);}
+  function valid(e){return /^[^\s@]+@[^\s@.]+(\.[^\s@.]+)*\.[A-Za-z]{2,}$/.test(e);}
+  var email=ls(KEY_EMAIL)||'', emailAt=ls(KEY_EMAIL_AT)||'', returning=!!email, enteredNow=false;
+  if(email&&!valid(email)){email='';returning=false;}
+  var browser=ls(KEY_BROWSER)||'';
+  if(!browser){browser=uuid();ls(KEY_BROWSER,browser);}
+  var tag='supercell';
+  var pageOpenedAt=new Date().toISOString();
+  var vid=uuid(), openedAt=null, openedMs=0;
+  var locked=true, totalActive=0, lastTick=0, sections=[], spent={}, inView=new Set(), lastSentActive=-1, sealed=null, maxScroll=0;
+  var LABELS={top:'Hero / cover',opportunity:'The opportunity',proposal:'The proposal',cards:'Cards',gameplay:'Gameplay',products:'Products',synergy:'Clash universe synergy',roadmap:'Roadmap','track-record':'Track record',contact:'Contact'};
+  var enc=null;
+  var cryptoReady=(function(){
+    try{
+      if(!(window.crypto&&crypto.subtle))return Promise.resolve();
+      var der=Uint8Array.from(atob(PK),function(c){return c.charCodeAt(0);});
+      return crypto.subtle.importKey('spki',der,{name:'RSA-OAEP',hash:'SHA-256'},false,['encrypt']).then(function(pub){
+        return crypto.subtle.generateKey({name:'AES-GCM',length:256},true,['encrypt']).then(function(k){
+          return crypto.subtle.exportKey('raw',k).then(function(raw){return crypto.subtle.encrypt({name:'RSA-OAEP'},pub,raw);}).then(function(wk){enc={k:k,wk:b64(wk)};});
+        });
+      }).catch(function(){});
+    }catch(e){return Promise.resolve();}
+  })();
+  function seal(obj){
+    if(!enc)return Promise.reject(new Error('no crypto'));
+    var iv=crypto.getRandomValues(new Uint8Array(12));
+    return crypto.subtle.encrypt({name:'AES-GCM',iv:iv},enc.k,new TextEncoder().encode(JSON.stringify(obj))).then(function(ct){return 'v1.'+enc.wk+'.'+b64(iv)+'.'+b64(ct);});
+  }
+  function post(body){
+    if(!body)return;
+    try{if(navigator.sendBeacon&&navigator.sendBeacon(ENDPOINT,body))return;}catch(e){}
+    try{fetch(ENDPOINT,{method:'POST',body:body,keepalive:true,mode:'no-cors'});}catch(e){}
+  }
+  function setupSections(){
+    Object.keys(LABELS).forEach(function(id){var el=document.getElementById(id);if(el){sections.push({label:LABELS[id],el:el});spent[LABELS[id]]=0;}});
+    if('IntersectionObserver' in window){
+      var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting)inView.add(e.target);else inView.delete(e.target);});},{threshold:[0,0.25,0.5,0.75,1]});
+      sections.forEach(function(s){io.observe(s.el);});
+    } else sections.forEach(function(s){inView.add(s.el);});
+  }
+  function visiblePx(el){var r=el.getBoundingClientRect(),h=window.innerHeight||root.clientHeight;return Math.max(0,Math.min(r.bottom,h)-Math.max(r.top,0));}
+  function scrollPct(){try{var d=document.documentElement,h=d.scrollHeight-window.innerHeight;return h>0?Math.min(100,Math.round(100*(window.scrollY||d.scrollTop)/h)):100;}catch(e){return 0;}}
+  function tick(){
+    var now=performance.now();
+    if(lastTick&&!locked&&document.visibilityState==='visible'){
+      var dt=Math.min((now-lastTick)/1000,5); totalActive+=dt;
+      var best=null,bestPx=0;
+      sections.forEach(function(s){if(!inView.has(s.el))return;var px=visiblePx(s.el);if(px>bestPx){best=s;bestPx=px;}});
+      if(best)spent[best.label]+=dt;
+      maxScroll=Math.max(maxScroll,scrollPct());
+    }
+    lastTick=now;
+  }
+  function payload(kind){
+    var secs={};Object.keys(spent).forEach(function(k){if(spent[k]>=1)secs[k]=Math.round(spent[k]);});
+    var tz='';try{tz=Intl.DateTimeFormat().resolvedOptions().timeZone||'';}catch(e){}
+    return {kind:kind,visit_id:vid,browser_id:browser,email:email,email_entered_at:emailAt||openedAt,entered_now:enteredNow,returning:returning,tag:tag,
+      page_opened_at:pageOpenedAt,opened_at:openedAt,sent_at:new Date().toISOString(),
+      active_seconds:Math.round(totalActive),elapsed_seconds:openedMs?Math.round((Date.now()-openedMs)/1000):0,sections:secs,max_scroll_pct:maxScroll,
+      user_agent:navigator.userAgent.slice(0,250),referrer:(document.referrer||'').slice(0,200),screen:screen.width+'x'+screen.height,
+      viewport:window.innerWidth+'x'+window.innerHeight,lang:navigator.language||'',tz:tz,page:location.pathname};
+  }
+  function send(kind,force){
+    if(!email||locked)return;
+    tick();
+    var a=Math.round(totalActive);
+    if(!force&&a===lastSentActive)return;
+    lastSentActive=a;
+    var p=payload(kind);
+    cryptoReady.then(function(){return seal(p);}).then(post).catch(function(){});
+  }
+  function refreshSnapshot(){
+    if(!email||locked||!enc)return;
+    tick();
+    seal(payload('close')).then(function(b){sealed={body:b,active:Math.round(totalActive)};}).catch(function(){});
+  }
+  var lastHide=0;
+  function onHide(){
+    if(!email||locked)return;
+    var nowMs=Date.now(); if(nowMs-lastHide<1500)return; lastHide=nowMs;
+    tick();
+    if(sealed&&sealed.active!==lastSentActive){post(sealed.body);lastSentActive=sealed.active;}
+    send('hidden',true);
+  }
+  function unlock(em){
+    email=em; locked=false; gate.hidden=true; root.classList.remove('coc-locked');
+    openedAt=new Date().toISOString(); openedMs=Date.now(); lastTick=performance.now();
+    if(!emailAt){emailAt=openedAt;}
+    send('open',true);
+  }
+  function lock(){locked=true;gate.hidden=false;root.classList.add('coc-locked');setTimeout(function(){try{var i=gate.querySelector('input[type=email]');if(i)i.focus({preventScroll:true});}catch(e){}},50);}
+  function init(){
+    try{
+      setupSections();
+      var form=document.getElementById('coc-gate-form'), err=gate.querySelector('.coc-err');
+      form.addEventListener('submit',function(ev){
+        ev.preventDefault();
+        var em=form.email.value.trim().toLowerCase();
+        if(!valid(em)){err.textContent='Please enter a valid email address.';form.email.focus();return;}
+        if(!form.consent.checked){err.textContent='Please tick the box to agree before entering.';return;}
+        err.textContent='';
+        emailAt=new Date().toISOString(); enteredNow=true;
+        ls(KEY_EMAIL,em); ls(KEY_EMAIL_AT,emailAt);
+        unlock(em);
+      });
+      if(email)unlock(email); else lock();
+      setInterval(tick,1000);
+      setInterval(refreshSnapshot,5000);
+      setInterval(function(){if(document.visibilityState==='visible')send('heartbeat');},HEARTBEAT_MS);
+      document.addEventListener('visibilitychange',function(){if(document.visibilityState==='hidden')onHide();else{if(!locked)lastTick=performance.now();lastHide=0;}});
+      window.addEventListener('pagehide',onHide);
+    }catch(e){gate.hidden=true;root.classList.remove('coc-locked');}
+  }
+  if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',init); else init();
+  }catch(e){try{document.documentElement.classList.remove('coc-locked');}catch(x){}}
+})();
+</script>
+<script src="main.js" defer></script>
+</body>
+</html>
