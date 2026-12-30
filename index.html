@@ -29,51 +29,61 @@
 @media (max-width:980px){.rw-grid{grid-template-columns:repeat(2,1fr)}}
 @media (max-width:600px){.rw-grid{grid-template-columns:1fr;gap:18px}.rewards{margin-top:56px}}
 </style>
-<style id="record-to-beat-css">
-#record-to-beat .rb-stats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px;margin:32px 0 16px}
-#record-to-beat .rb-stat{padding:22px 18px;border-radius:16px;background:linear-gradient(165deg,rgba(46,124,246,.18),rgba(7,19,43,.9));border:1px solid rgba(255,204,0,.3);min-width:0}
-#record-to-beat .rb-stat b{display:block;font:400 clamp(32px,3.6vw,48px)/1.05 LG,sans-serif;color:var(--y)}
-#record-to-beat .rb-stat span{display:block;margin-top:8px;color:var(--mute);font:700 14px/1.3 Barlow,sans-serif}
-#record-to-beat .rb-partner{display:flex;justify-content:space-between;align-items:center;gap:24px;padding:18px 22px;border-radius:16px;background:rgba(255,255,255,.06);border:1px solid var(--line);color:var(--mute);line-height:1.5}
-#record-to-beat .rb-partner p{margin:0}
-#record-to-beat .rb-partner p:last-child{white-space:nowrap}
-#record-to-beat strong{color:#fff}
-#record-to-beat .rb-sub{margin:34px 0 14px;color:#fff;font:400 28px/1.1 LG,sans-serif;text-transform:uppercase}
-#record-to-beat .rb-table-wrap{overflow:hidden;border:1px solid var(--line);border-radius:16px}
-#record-to-beat .rb-table{width:100%;border-collapse:collapse;table-layout:fixed;background:rgba(7,19,43,.7)}
-#record-to-beat .rb-table th,#record-to-beat .rb-table td{padding:15px 16px;text-align:left;vertical-align:middle;border-bottom:1px solid var(--line);overflow-wrap:anywhere;line-height:1.35}
-#record-to-beat .rb-table tr:last-child>*{border-bottom:0}
-#record-to-beat .rb-table thead th{background:rgba(46,124,246,.2);color:#fff;font:800 16px/1.25 Barlow,sans-serif}
-#record-to-beat .rb-table tbody th{color:var(--mute);font:700 14px/1.3 Barlow,sans-serif}
-#record-to-beat .rb-table td{color:#fff;font:600 16px/1.35 Barlow,sans-serif}
-#record-to-beat .rb-table td:nth-child(3),#record-to-beat .rb-table td:nth-child(4){color:var(--y)}
-#record-to-beat .rb-table small{display:block;margin-top:4px;color:var(--mute);font-size:12px;font-weight:500}
-#record-to-beat .rb-sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap}
-#record-to-beat .rb-company{margin:14px 0 24px;color:var(--mute);font-size:16px}
-#record-to-beat .rb-goal{padding:24px 26px;border-radius:18px;background:linear-gradient(135deg,rgba(255,204,0,.16),rgba(46,124,246,.15));border:1px solid rgba(255,204,0,.45)}
-#record-to-beat .rb-goal>strong{display:block;color:var(--y);font:400 clamp(28px,3.4vw,40px)/1.05 LG,sans-serif;text-transform:uppercase;margin-bottom:10px}
-#record-to-beat .rb-goal p{margin:8px 0 0;color:#fff;line-height:1.5}
-#record-to-beat .rb-goal .rb-estimate{padding-top:14px;margin-top:16px;border-top:1px solid var(--line);color:var(--mute);font-size:15px}
-#record-to-beat .rb-estimate b{color:#fff}
-#record-to-beat .rb-sources{margin:16px 0 0;color:#a9bfdf;font:400 12px/1.65 Barlow,sans-serif;overflow-wrap:anywhere}
-#record-to-beat .rb-sources a{color:#c4d7f5;text-decoration:underline;text-underline-offset:2px}
+<style id="kickstarter-css">
+#kickstarter .ks-anchor{display:block;position:relative;height:0;scroll-margin-top:60px}
+#kickstarter .ks-sub{margin:36px 0 12px;color:#fff;font:400 28px/1.1 LG,sans-serif;text-transform:uppercase}
+#kickstarter .ks-note{margin:0 0 16px;color:var(--mute);line-height:1.5}
+#kickstarter .ks-rank{list-style:none;margin:18px 0 8px;padding:0;display:grid;gap:10px}
+#kickstarter .ks-rank li{display:grid;grid-template-columns:52px minmax(0,1.6fr) minmax(0,1.1fr) minmax(0,.7fr) 120px;gap:12px;align-items:center;padding:14px 16px;border-radius:16px;background:rgba(7,19,43,.7);border:1px solid var(--line)}
+#kickstarter .ks-rank li.ks-top{background:linear-gradient(135deg,rgba(255,204,0,.16),rgba(46,124,246,.14));border-color:rgba(255,204,0,.45)}
+#kickstarter .ks-n{font:400 28px/1 LG,sans-serif;color:var(--y)}
+#kickstarter .ks-name{color:#fff;font:800 17px/1.25 Barlow,sans-serif}
+#kickstarter .ks-name small{display:block;margin-top:3px;color:var(--mute);font:600 13px/1.3 Barlow,sans-serif}
+#kickstarter .ks-amt{color:var(--y);font:800 18px/1.25 Barlow,sans-serif}
+#kickstarter .ks-amt small,#kickstarter .ks-back small{display:block;margin-top:3px;color:var(--mute);font:600 12px/1.3 Barlow,sans-serif}
+#kickstarter .ks-back{color:#fff;font:700 16px/1.25 Barlow,sans-serif}
+#kickstarter .ks-year{color:var(--mute);font:700 15px/1.25 Barlow,sans-serif;text-align:right}
+#kickstarter .ks-stats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px;margin:18px 0 16px}
+#kickstarter .ks-stat{padding:22px 18px;border-radius:16px;background:linear-gradient(165deg,rgba(46,124,246,.18),rgba(7,19,43,.9));border:1px solid rgba(255,204,0,.3);min-width:0}
+#kickstarter .ks-stat b{display:block;font:400 clamp(32px,3.6vw,48px)/1.05 LG,sans-serif;color:var(--y)}
+#kickstarter .ks-stat span{display:block;margin-top:8px;color:var(--mute);font:700 14px/1.3 Barlow,sans-serif}
+#kickstarter .ks-partner{display:flex;justify-content:space-between;align-items:center;gap:24px;padding:18px 22px;border-radius:16px;background:rgba(255,255,255,.06);border:1px solid var(--line);color:var(--mute);line-height:1.5}
+#kickstarter .ks-partner p{margin:0}
+#kickstarter .ks-partner p:last-child{white-space:nowrap}
+#kickstarter strong{color:#fff}
+#kickstarter .ks-table-wrap{overflow:hidden;border:1px solid var(--line);border-radius:16px}
+#kickstarter .ks-table{width:100%;border-collapse:collapse;table-layout:fixed;background:rgba(7,19,43,.7)}
+#kickstarter .ks-table th,#kickstarter .ks-table td{padding:15px 16px;text-align:left;vertical-align:middle;border-bottom:1px solid var(--line);overflow-wrap:anywhere;line-height:1.35}
+#kickstarter .ks-table tr:last-child>*{border-bottom:0}
+#kickstarter .ks-table thead th{background:rgba(46,124,246,.2);color:#fff;font:800 16px/1.25 Barlow,sans-serif}
+#kickstarter .ks-table tbody th{color:var(--mute);font:700 14px/1.3 Barlow,sans-serif}
+#kickstarter .ks-table td{color:#fff;font:600 16px/1.35 Barlow,sans-serif}
+#kickstarter .ks-table td:nth-child(3),#kickstarter .ks-table td:nth-child(4){color:var(--y)}
+#kickstarter .ks-table small{display:block;margin-top:4px;color:var(--mute);font-size:12px;font-weight:500}
+#kickstarter .ks-sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap}
+#kickstarter .ks-company{margin:16px 0 0;color:var(--mute);font-size:16px}
+#kickstarter .ks-sources{margin:16px 0 0;color:#a9bfdf;font:400 12px/1.65 Barlow,sans-serif;overflow-wrap:anywhere}
+#kickstarter .ks-sources a{color:#c4d7f5;text-decoration:underline;text-underline-offset:2px}
 @media(max-width:760px){
- #record-to-beat .rb-stats{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin-top:24px}
- #record-to-beat .rb-stat{padding:16px 14px}
- #record-to-beat .rb-partner{flex-direction:column;align-items:flex-start;gap:8px;padding:16px}
- #record-to-beat .rb-goal{padding:20px 18px}
+ #kickstarter .ks-stats{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+ #kickstarter .ks-stat{padding:16px 14px}
+ #kickstarter .ks-partner{flex-direction:column;align-items:flex-start;gap:8px;padding:16px}
+ #kickstarter .ks-rank li{grid-template-columns:40px minmax(0,1fr);gap:6px 10px;padding:14px}
+ #kickstarter .ks-n{grid-row:span 3}
+ #kickstarter .ks-amt,#kickstarter .ks-back,#kickstarter .ks-year{grid-column:2;text-align:left}
 }
 @media(max-width:640px){
- #record-to-beat .rb-table-wrap{overflow:visible;border:0}
- #record-to-beat .rb-table,#record-to-beat .rb-table tbody,#record-to-beat .rb-table tr,#record-to-beat .rb-table th,#record-to-beat .rb-table td{display:block;width:100%}
- #record-to-beat .rb-table{background:none}
- #record-to-beat .rb-table thead{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0,0,0,0)}
- #record-to-beat .rb-table tbody tr{margin-bottom:10px;padding:6px 0;border:1px solid var(--line);border-radius:14px;background:rgba(7,19,43,.7)}
- #record-to-beat .rb-table tbody th{padding:8px 14px;color:#fff;font-size:16px;font-weight:800}
- #record-to-beat .rb-table td{display:flex;justify-content:space-between;align-items:baseline;flex-wrap:wrap;gap:4px 12px;padding:8px 14px;border-bottom:0;text-align:right;font-size:14px}
- #record-to-beat .rb-table td:before{content:attr(data-label);color:var(--mute);text-align:left;font-weight:500;flex:0 0 43%}
- #record-to-beat .rb-table td .rb-value{flex:1;min-width:0}
- #record-to-beat .rb-stat b{font-size:32px}
+ #kickstarter .ks-table-wrap{overflow:visible;border:0}
+ #kickstarter .ks-table,#kickstarter .ks-table tbody,#kickstarter .ks-table tr,#kickstarter .ks-table th,#kickstarter .ks-table td{display:block;width:100%}
+ #kickstarter .ks-table{background:none}
+ #kickstarter .ks-table thead{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0,0,0,0)}
+ #kickstarter .ks-table tbody tr{margin-bottom:10px;padding:6px 0;border:1px solid var(--line);border-radius:14px;background:rgba(7,19,43,.7)}
+ #kickstarter .ks-table tbody th{padding:8px 14px;color:#fff;font-size:16px;font-weight:800}
+ #kickstarter .ks-table td{display:flex;justify-content:space-between;align-items:baseline;flex-wrap:wrap;gap:4px 12px;padding:8px 14px;border-bottom:0;text-align:right;font-size:14px}
+ #kickstarter .ks-table td:before{content:attr(data-label);color:var(--mute);text-align:left;font-weight:500;flex:0 0 43%}
+ #kickstarter .ks-table td .ks-value{flex:1;min-width:0}
+ #kickstarter .ks-stat b{font-size:32px}
+ #kickstarter .ks-sub{font-size:24px}
 }
 </style>
 </head>
@@ -193,7 +203,7 @@
       <div>
         <div class="pillar rv"><h3>One Clash Universe tabletop brand</h3><p>Clash of Cards anchors Set 1 in a Clash Royale-style 3-Tower Arena foundation while expanding across the wider Clash world, uniting iconic Champions, Troops, Spells, and Defenses in a standalone physical TCG.</p></div>
         <div class="pillar rv" style="--d:1"><h3>50-card decks built for box velocity</h3><p>50-card decks paired with 4x copy limits and fast draw-to-hand-limit cycle cards keep games brisk while driving full playset demand, repeat booster purchases, and healthy local game store sell-through.</p></div>
-        <div class="pillar rv" style="--d:2"><h3>Collector chase &amp; weekly LGS play</h3><p>Premium chase tiers (Evolution Foils, Star-Level Gold Borders, Full-Art Champions, and Secret Crown Rares) paired with Supercell ID in-game currency pack codes (Gems and Gold) and weekly local store leagues.</p></div>
+        <div class="pillar rv" style="--d:2"><h3>Collector chase &amp; weekly LGS play</h3><p>Premium chase tiers (Evolution Foils, Star-Level Gold Borders, Full-Art Champions, and Secret Crown Rares) paired with Supercell ID cosmetic code rewards (skins, emotes, banners, card backs, and scenery) and weekly local store leagues.</p></div>
       </div>
       <div>
         <div class="k" style="justify-content:center">6-Card Launch Showcase (SAMPLE)</div>
@@ -421,7 +431,7 @@
         <div class="sku-body">
           <div class="sku-top"><small>12 Game Cards &middot; Chase Foils Inside</small><span class="sku-price">$4.99</span></div>
           <h3>12-Card Booster Pack</h3>
-          <p>Full-art metallic foil packs fueling 4x playset demand and collector chases across Evolution Foils, Star-Level Gold Borders, Full-Art Champions, and Secret Crown Rares, plus a Supercell ID reward insert redeemable for in-game Gems and Gold.</p>
+          <p>Full-art metallic foil packs fueling 4x playset demand and collector chases across Evolution Foils, Star-Level Gold Borders, Full-Art Champions, and Secret Crown Rares, plus a Supercell ID reward insert redeemable for cosmetic rewards such as skins, emotes, banners, card backs, and scenery.</p>
         </div>
       </article>
 
@@ -463,7 +473,7 @@
     <div class="k rv"><span class="marker">5</span>Physical + digital synergy</div>
     <h2 class="rv" style="--d:1">Connect across the <span class="y">Clash universe.</span></h2>
     <div class="tape"></div>
-    <p class="lead rv">Crack the pack. Scan with Supercell ID. Redeemable Clash in-game currency (Gems and Gold) connecting physical tabletop packs directly to mobile play.</p>
+    <p class="lead rv">Crack the pack. Scan with Supercell ID. Cosmetic Clash rewards, such as skins, emotes, banners, card backs, and scenery, connecting physical tabletop packs directly to mobile play.</p>
 
     <div class="unlock-grid">
       <div class="insert rv">
@@ -472,25 +482,25 @@
         <div class="ib"><img src="assets/art/hero_bg.webp" alt="Clash of Cards Arena Reward Drop Sample insert" width="1200" height="520" loading="lazy" style="width:100%;height:auto"></div>
         <div class="qr">
           <div class="qrbox" aria-hidden="true"><i></i><i></i><i></i><i style="background:none"></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i style="background:none"></i><i style="background:none"></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i style="background:none"></i><i style="background:none"></i><i style="background:none"></i><i></i><i></i><i style="background:none"></i><i style="background:none"></i><i style="background:none"></i><i></i><i></i><i style="background:none"></i><i style="background:none"></i><i style="background:none"></i><i></i><i></i><i></i><i></i><i style="background:none"></i><i></i><i></i><i style="background:none"></i><i style="background:none"></i><i></i><i></i><i></i><i style="background:none"></i><i style="background:none"></i><i style="background:none"></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i style="background:none"></i><i style="background:none"></i><i style="background:none"></i></div>
-          <div><b>Scan + redeem</b><br><span style="color:var(--mute);font-size:14px">Link your Supercell ID. Redeem in-game Gems and Gold across Supercell's Clash titles.</span></div>
+          <div><b>Scan + redeem</b><br><span style="color:var(--mute);font-size:14px">Link your Supercell ID. Redeem cosmetic rewards, such as skins, emotes, and banners, across Supercell's Clash titles.</span></div>
         </div>
         <div class="code">CLH-0000 &middot; Sample only, no reward</div>
-        <p style="color:var(--mute);font-size:14.5px;margin:14px 0 0">A sealed insert carries a single-use code or QR connecting physical Booster Packs, Starter Arena Decks, and Royal Chest Collector Tins to redeemable Clash Gems and Gold.</p>
+        <p style="color:var(--mute);font-size:14.5px;margin:14px 0 0">A sealed insert carries a single-use code or QR connecting physical Booster Packs, Starter Arena Decks, and Royal Chest Collector Tins to cosmetic Clash rewards, including skins, emotes, banners, card backs, and scenery.</p>
       </div>
 
       <div>
-        <div class="k">Supercell ID In-Game Currency Rewards (Gems &amp; Gold)</div>
+        <div class="k">Supercell ID Cosmetic Code Rewards</div>
         <div class="unl">
-          <figure class="rv"><b>Booster Pack Gems</b><span>Every sealed 12-card Booster Pack includes a Supercell ID code redeemable for in-game Clash Gems.</span></figure>
-          <figure class="rv" style="--d:1"><b>Starter Deck Gold</b><span>Starter Arena Decks include a bonus Clash Gold drop so tabletop players earn instant mobile value.</span></figure>
-          <figure class="rv" style="--d:2"><b>Collector Tin Vault</b><span>Royal Chest Collector Tins carry a higher-tier bundle of Gems and Gold scaled to the collector SKU.</span></figure>
-          <figure class="rv" style="--d:3"><b>Cross-Title Currency</b><span>Single-use Supercell ID codes redeem across Clash Royale and Clash of Clans to drive recurring mobile play.</span></figure>
+          <figure class="rv"><b>Booster Pack Cosmetic</b><span>Every sealed 12-card Booster Pack includes a Supercell ID code redeemable for a cosmetic reward, such as an emote or card back.</span></figure>
+          <figure class="rv" style="--d:1"><b>Starter Deck Cosmetic</b><span>Starter Arena Decks include a bonus cosmetic code, such as a hero skin or battle banner.</span></figure>
+          <figure class="rv" style="--d:2"><b>Collector Tin Cosmetics</b><span>Royal Chest Collector Tins carry a premium set of cosmetic rewards, such as a skin, scenery, and card back.</span></figure>
+          <figure class="rv" style="--d:3"><b>Cross-Title Cosmetics</b><span>Single-use Supercell ID codes unlock cosmetic rewards across Clash Royale and Clash of Clans.</span></figure>
         </div>
         <div class="flow">
           <div class="rv"><b>01 Open</b><p>Find the reward insert.</p></div>
           <div class="rv" style="--d:1"><b>02 Scan</b><p>QR or manual code.</p></div>
           <div class="rv" style="--d:2"><b>03 Link</b><p>Sign in with Supercell ID.</p></div>
-          <div class="rv" style="--d:3"><b>04 Redeem</b><p>Claim Gems &amp; Gold.</p></div>
+          <div class="rv" style="--d:3"><b>04 Redeem</b><p>Claim your cosmetic reward.</p></div>
         </div>
       </div>
     </div>
@@ -541,16 +551,16 @@
           <div class="rw-body">
             <small>Clash of Clans &middot; Scenery</small>
             <h3>Card Collector Scenery</h3>
-            <p>A village scenery that turns your base into a trading card playmat, with card tiles, booster packs, and treasure chests.</p>
+            <p>A village scenery that turns your base into a trading card playmat, with card tiles and booster packs.</p>
             <span class="rw-tag">Redeem with code in pack</span>
           </div>
         </article>
         <article class="rw-tile rv" style="--d:2">
-          <div class="rw-media"><img src="assets/img/reward-booster-chest-card-back.webp" alt="Booster pack styled chest concept with foil cards and a card back" width="960" height="720" loading="lazy"><span class="rw-sample">SAMPLE</span></div>
+          <div class="rw-media"><img src="assets/img/reward-booster-chest-card-back.webp" alt="Booster pack styled card back cosmetic concept with foil cards" width="960" height="720" loading="lazy"><span class="rw-sample">SAMPLE</span></div>
           <div class="rw-body">
-            <small>Clash Royale &middot; Chest and card back</small>
-            <h3>Booster Chest and Card Back</h3>
-            <p>A booster pack styled reward chest bursting with foil cards, plus a matching trading card back cosmetic.</p>
+            <small>Clash Royale &middot; Card back cosmetic</small>
+            <h3>Booster Pack Card Back</h3>
+            <p>A cosmetic trading card back styled after a Clash of Cards booster pack, shown with foil cards.</p>
             <span class="rw-tag">Redeem with code in pack</span>
           </div>
         </article>
@@ -561,52 +571,62 @@
     <h3 class="rv" style="margin-top:72px;font:400 clamp(28px,3.8vw,48px)/1 LG,sans-serif">A two-way <span class="y">Clash flywheel.</span></h3>
     <div class="wheel">
       <div class="rv"><h3>Physical Packs</h3><p>Boosters, Starter Arena Decks, and Royal Chest Collector Tins drive fresh engagement back across Supercell's Clash titles.</p></div>
-      <div class="rv" style="--d:1"><h3>Supercell ID Bridge</h3><p>In-game news tabs and seasonal Arena events introduce millions of Clash players to the physical TCG with redeemable Gems and Gold cross-rewards.</p></div>
+      <div class="rv" style="--d:1"><h3>Supercell ID Bridge</h3><p>In-game news tabs and seasonal Arena events introduce millions of Clash players to the physical TCG with redeemable cosmetic code rewards, such as skins, emotes, and banners.</p></div>
       <div class="rv" style="--d:2"><h3>LGS Arena Leagues</h3><p>Weekly local game store tournaments and 2v2 leagues turn digital Clash fans into real-world tabletop communities.</p></div>
       <div class="rv" style="--d:3"><h3>Collector Chase</h3><p>Evolution Foils, Star-Level Gold Borders, Full-Art Champions, and Secret Crown Rares keep collectors hunting every new seasonal set.</p></div>
     </div>
   </div>
 </section>
 
-<section class="s" id="record-to-beat">
+<section class="s" id="kickstarter">
+  <span class="ks-anchor" id="record-to-beat" aria-hidden="true"></span>
   <div class="wrap">
-    <div class="k rv"><span class="marker">+</span>Record to beat</div>
-    <h2 class="rv" style="--d:1">The Cyberpunk TCG<br><span class="y">benchmark.</span></h2>
+    <div class="k rv"><span class="marker">+</span>Kickstarter</div>
+    <h2 class="rv" style="--d:1">Kickstarter as a<br><span class="y">go-to-market.</span></h2>
     <div class="tape"></div>
-    <p class="lead rv" style="--d:2;margin-top:20px">Cyberpunk TCG, made by WeirdCo under license from CD PROJEKT RED, raised $28,353,088 from 50,773 backers on Kickstarter between Mar 17 and Apr 17, 2026. It is the most-funded game of any kind in Kickstarter history.</p>
+    <p class="lead rv" style="--d:2;margin-top:20px">A Kickstarter campaign can launch a trading card game directly with players and collectors, building an audience and showing demand before retail. The campaigns below show how far that approach can go.</p>
 
-    <div class="rb-stats">
-      <div class="rb-stat rv"><b>$28.35M</b><span>Raised on Kickstarter</span></div>
-      <div class="rb-stat rv" style="--d:1"><b>50,773</b><span>Backers</span></div>
-      <div class="rb-stat rv" style="--d:2"><b>Minutes</b><span>To reach its $100K goal</span></div>
-      <div class="rb-stat rv" style="--d:3"><b>$8M+</b><span>In about 24 hours</span></div>
+    <h3 class="ks-sub rv">Top-funded trading card game campaigns on Kickstarter</h3>
+    <p class="ks-note rv">Ranked by amount raised. Altered and Sorcery ran in euros and New Zealand dollars, so their US dollar figures are approximate conversions.</p>
+    <ol class="ks-rank">
+      <li class="ks-top rv"><span class="ks-n">1</span><span class="ks-name">Cyberpunk TCG<small>WeirdCo, licensed by CD PROJEKT RED</small></span><span class="ks-amt">$28,353,088</span><span class="ks-back">50,773<small>backers</small></span><span class="ks-year">2026</span></li>
+      <li class="rv" style="--d:1"><span class="ks-n">2</span><span class="ks-name">Altered TCG<small>Equinox</small></span><span class="ks-amt">&euro;6,213,305<small>about US$6.73 million</small></span><span class="ks-back">14,997<small>backers</small></span><span class="ks-year">2024</span></li>
+      <li class="rv" style="--d:2"><span class="ks-n">3</span><span class="ks-name">Sorcery: Contested Realm<small>Erik's Curiosa</small></span><span class="ks-amt">NZ$5,784,804<small>about US$4.02 million</small></span><span class="ks-back">6,456<small>backers</small></span><span class="ks-year">2022</span></li>
+      <li class="rv" style="--d:3"><span class="ks-n">4</span><span class="ks-name">Elestrals TCG<small>Elestrals</small></span><span class="ks-amt">$1,470,355</span><span class="ks-back">7,530<small>backers</small></span><span class="ks-year">2022</span></li>
+      <li class="rv"><span class="ks-n">5</span><span class="ks-name">Origins TCG: Alpha Edition<small>Koin Games, digital TCG</small></span><span class="ks-amt">$1,161,310</span><span class="ks-back">3,932<small>backers</small></span><span class="ks-year">2026</span></li>
+      <li class="rv" style="--d:1"><span class="ks-n">6</span><span class="ks-name">Grand Archive TCG<small>Weebs of the Shore</small></span><span class="ks-amt">$947,401</span><span class="ks-back">1,539<small>backers</small></span><span class="ks-year">2021 to 2022</span></li>
+      <li class="rv" style="--d:2"><span class="ks-n">7</span><span class="ks-name">Kryptik TCG<small>Tanner McBride</small></span><span class="ks-amt">$873,165</span><span class="ks-back">1,484<small>backers</small></span><span class="ks-year">2022</span></li>
+      <li class="rv" style="--d:3"><span class="ks-n">8</span><span class="ks-name">Alpha Clash TCG: The Awakening<small>Alpha Clash</small></span><span class="ks-amt">$422,809</span><span class="ks-back">1,260<small>backers</small></span><span class="ks-year">2022 to 2023</span></li>
+    </ol>
+
+    <h3 class="ks-sub rv">Why Cyberpunk TCG succeeded</h3>
+    <p class="lead rv">Cyberpunk TCG, made by WeirdCo under license from CD PROJEKT RED, raised $28,353,088 from 50,773 backers on Kickstarter between Mar 17 and Apr 17, 2026. It succeeded because the IP owner itself got behind it: CD PROJEKT RED co-created art, handled approvals, and promoted the campaign on its own official channels.</p>
+    <div class="ks-stats">
+      <div class="ks-stat rv"><b>$28.35M</b><span>Raised on Kickstarter</span></div>
+      <div class="ks-stat rv" style="--d:1"><b>50,773</b><span>Backers</span></div>
+      <div class="ks-stat rv" style="--d:2"><b>Minutes</b><span>To reach its $100K goal</span></div>
+      <div class="ks-stat rv" style="--d:3"><b>$8M+</b><span>In about 24 hours</span></div>
     </div>
-
-    <div class="rb-partner rv">
-      <p><strong>Close work with the licensor.</strong> CD PROJEKT RED co-created art, handled approvals, and promoted the campaign on its own channels.</p>
+    <div class="ks-partner rv">
+      <p><strong>The IP owner got behind it.</strong> CD PROJEKT RED co-created art, handled approvals, and promoted the campaign on its own official channels.</p>
       <p><strong>Retail launch:</strong> Nov 6, 2026.</p>
     </div>
 
-    <h3 class="rb-sub rv">Audience comparison</h3>
-    <div class="rb-table-wrap rv">
-      <table class="rb-table">
-        <thead><tr><th scope="col"><span class="rb-sr">Audience measure</span></th><th scope="col">Cyberpunk 2077</th><th scope="col">Clash of Clans</th><th scope="col">Clash Royale</th></tr></thead>
+    <h3 class="ks-sub rv">Cyberpunk and Supercell audiences</h3>
+    <p class="ks-note rv">A side-by-side look at the Cyberpunk and Clash audiences. These figures compare reach. They are not a projection.</p>
+    <div class="ks-table-wrap rv">
+      <table class="ks-table">
+        <thead><tr><th scope="col"><span class="ks-sr">Audience measure</span></th><th scope="col">Cyberpunk 2077</th><th scope="col">Clash of Clans</th><th scope="col">Clash Royale</th></tr></thead>
         <tbody>
-          <tr><th scope="row">Sales or downloads</th><td data-label="Cyberpunk 2077"><span class="rb-value">40M copies sold</span></td><td data-label="Clash of Clans"><span class="rb-value">500M+ Google Play downloads</span></td><td data-label="Clash Royale"><span class="rb-value">500M+ Google Play downloads</span></td></tr>
-          <tr><th scope="row">Monthly active users</th><td data-label="Cyberpunk 2077"><span class="rb-value">Not reported</span></td><td data-label="Clash of Clans"><span class="rb-value">See Supercell total below</span></td><td data-label="Clash Royale"><span class="rb-value">About 65.6M<small>AppMagic estimate, Jun 2026</small></span></td></tr>
-          <tr><th scope="row">YouTube subscribers</th><td data-label="Cyberpunk 2077"><span class="rb-value">1.97M</span></td><td data-label="Clash of Clans"><span class="rb-value">21.9M</span></td><td data-label="Clash Royale"><span class="rb-value">11.9M</span></td></tr>
+          <tr><th scope="row">Sales or downloads</th><td data-label="Cyberpunk 2077"><span class="ks-value">40M copies sold</span></td><td data-label="Clash of Clans"><span class="ks-value">500M+ Google Play downloads</span></td><td data-label="Clash Royale"><span class="ks-value">500M+ Google Play downloads</span></td></tr>
+          <tr><th scope="row">Monthly active users</th><td data-label="Cyberpunk 2077"><span class="ks-value">Not reported</span></td><td data-label="Clash of Clans"><span class="ks-value">Included in Supercell total</span></td><td data-label="Clash Royale"><span class="ks-value">About 65.6M<small>AppMagic estimate, Jun 2026</small></span></td></tr>
+          <tr><th scope="row">YouTube subscribers</th><td data-label="Cyberpunk 2077"><span class="ks-value">1.97M</span></td><td data-label="Clash of Clans"><span class="ks-value">21.9M</span></td><td data-label="Clash Royale"><span class="ks-value">11.9M</span></td></tr>
         </tbody>
       </table>
     </div>
-    <p class="rb-company rv"><strong>Supercell:</strong> 290M monthly active users across its games in 2025.</p>
+    <p class="ks-company rv"><strong>Supercell:</strong> 290M monthly active users across its games in 2025.</p>
 
-    <div class="rb-goal rv">
-      <strong>Our goal: break the record.</strong>
-      <p>Together, we can aim for a Clash of Cards campaign that raises more than $28,353,088 and becomes the new most-funded game on Kickstarter.</p>
-      <p class="rb-estimate"><b>Illustrative estimate, not a forecast:</b> at 5% of Cyberpunk's conversion rate, the combined Google Play downloads of both Clash games (at least 1 billion) would bring in about $35M, assuming the same average pledge as Cyberpunk TCG (about $558).</p>
-    </div>
-
-    <p class="rb-sources">Sources: <a href="https://www.kickstarter.com/projects/cyberpunktcg/the-official-cyberpunk-trading-card-game" target="_blank" rel="noopener">Cyberpunk TCG Kickstarter</a>; <a href="https://www.ign.com/articles/cyberpunk-tcg-kickstarter-record-25-million" target="_blank" rel="noopener">IGN</a>; <a href="https://www.polygon.com/cyberpunk-tcg-kickstarter-interview/" target="_blank" rel="noopener">Polygon</a>; <a href="https://www.cdprojekt.com/en/media/news/cyberpunk-trading-card-game-celebrates-official-release/" target="_blank" rel="noopener">CD PROJEKT RED</a>; <a href="https://www.videogameschronicle.com/news/cyberpunk-2077-has-sold-40-million-copies/" target="_blank" rel="noopener">VGC</a>; <a href="https://play.google.com/store/apps/details?id=com.supercell.clashofclans&amp;hl=en" target="_blank" rel="noopener">Google Play, Clash of Clans</a>; <a href="https://play.google.com/store/apps/details?id=com.supercell.clashroyale&amp;hl=en" target="_blank" rel="noopener">Google Play, Clash Royale</a>; <a href="https://www.blog.udonis.co/mobile-marketing/mobile-games/clash-royale-player-count" target="_blank" rel="noopener">AppMagic estimate via Udonis</a>; official YouTube channels for <a href="https://www.youtube.com/@CyberpunkGame" target="_blank" rel="noopener">Cyberpunk 2077</a>, <a href="https://www.youtube.com/@ClashOfClans" target="_blank" rel="noopener">Clash of Clans</a>, and <a href="https://www.youtube.com/@ClashRoyale" target="_blank" rel="noopener">Clash Royale</a>; <a href="https://supercell.com/en/news/the-best-games-havent-been-made-yet/" target="_blank" rel="noopener">Supercell 2025</a>. Paid copies and free downloads are different measures.</p>
+    <p class="ks-sources">Sources: <a href="https://www.kickstarter.com/projects/cyberpunktcg/the-official-cyberpunk-trading-card-game" target="_blank" rel="noopener">Cyberpunk TCG Kickstarter</a>; <a href="https://www.kickstarter.com/projects/equinox-studio/altered-tcg" target="_blank" rel="noopener">Altered TCG Kickstarter</a>; <a href="https://techraptor.net/tabletop/news/altered-tcg-ends-kickstarter-as-most-funded-tcg-ever" target="_blank" rel="noopener">TechRaptor, Altered US dollar conversion</a>; <a href="https://www.kickstarter.com/projects/sorcerytcg/sorcery-contested-realm-tcg" target="_blank" rel="noopener">Sorcery Kickstarter</a>; <a href="https://www.hicreategames.com/lessons-from-kickstarters-4-most-successful-tcgs/" target="_blank" rel="noopener">Hicreate Games, Sorcery US dollar conversion</a>; <a href="https://www.kickstarter.com/projects/elestrals/elestralstcg" target="_blank" rel="noopener">Elestrals TCG Kickstarter</a>; <a href="https://www.backerkit.com/projects/koingames/origins-trading-card-game-alpha-edition" target="_blank" rel="noopener">BackerKit, Origins TCG</a>; <a href="https://www.backerkit.com/projects/weebs/grand-archive-tcg" target="_blank" rel="noopener">BackerKit, Grand Archive TCG</a>; <a href="https://www.kickstarter.com/projects/tannermcbride/kryptik-trading-card-game" target="_blank" rel="noopener">Kryptik TCG Kickstarter</a>; <a href="https://www.kickstarter.com/projects/alphaclash/alpha-clash-tcg-the-awakening-booster-set-1" target="_blank" rel="noopener">Alpha Clash Kickstarter</a>; <a href="https://www.ign.com/articles/cyberpunk-tcg-kickstarter-record-25-million" target="_blank" rel="noopener">IGN</a>; <a href="https://www.polygon.com/cyberpunk-tcg-kickstarter-interview/" target="_blank" rel="noopener">Polygon</a>; <a href="https://www.cdprojekt.com/en/media/news/cyberpunk-trading-card-game-celebrates-official-release/" target="_blank" rel="noopener">CD PROJEKT RED</a>; <a href="https://www.videogameschronicle.com/news/cyberpunk-2077-has-sold-40-million-copies/" target="_blank" rel="noopener">VGC</a>; <a href="https://play.google.com/store/apps/details?id=com.supercell.clashofclans&amp;hl=en" target="_blank" rel="noopener">Google Play, Clash of Clans</a>; <a href="https://play.google.com/store/apps/details?id=com.supercell.clashroyale&amp;hl=en" target="_blank" rel="noopener">Google Play, Clash Royale</a>; <a href="https://www.blog.udonis.co/mobile-marketing/mobile-games/clash-royale-player-count" target="_blank" rel="noopener">AppMagic estimate via Udonis</a>; official YouTube channels for <a href="https://www.youtube.com/@CyberpunkGame" target="_blank" rel="noopener">Cyberpunk 2077</a>, <a href="https://www.youtube.com/@ClashOfClans" target="_blank" rel="noopener">Clash of Clans</a>, and <a href="https://www.youtube.com/@ClashRoyale" target="_blank" rel="noopener">Clash Royale</a>; <a href="https://supercell.com/en/news/the-best-games-havent-been-made-yet/" target="_blank" rel="noopener">Supercell 2025</a>. Paid copies and free downloads are different measures.</p>
   </div>
 </section>
 
@@ -881,5 +901,17 @@ html.coc-locked body>section,html.coc-locked body>footer,html.coc-locked body>he
 })();
 </script>
 <script src="main.js?v=20261230-root-update" defer></script>
+<script id="kickstarter-alias">
+(function(){
+  function go(){
+    if(location.hash!=='#record-to-beat') return;
+    var s=document.getElementById('kickstarter');
+    if(s) s.scrollIntoView();
+  }
+  window.addEventListener('hashchange', go);
+  window.addEventListener('load', function(){ setTimeout(go, 50); setTimeout(go, 400); });
+  if(document.readyState==='complete') setTimeout(go, 50);
+})();
+</script>
 </body>
 </html>
